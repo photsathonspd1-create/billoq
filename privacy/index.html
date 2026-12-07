@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Billoq (com.billoq.app)</title>
+  <meta name="description" content="Official Privacy Policy for Billoq (com.billoq.app) — Offline-First Business Document, Invoice &amp; Tax Suite. Bilingual English &amp; Thai." />
+  <link rel="icon" type="image/png" href="../assets/billoq-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-link" href="../">
+        <img src="../assets/billoq-icon.png" alt="Billoq App Icon" />
+        <span>Billoq</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../">หน้าแรก</a>
+        <a class="active" href="./">Privacy Policy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../delete-data/">Data Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc-shell">
+    <article class="doc-card">
+      <h1>Privacy Policy / นโยบายความเป็นส่วนตัว</h1>
+      <div class="doc-meta">
+        <strong>App Name:</strong> Billoq &nbsp;·&nbsp;
+        <strong>Android Package ID:</strong> <code>com.billoq.app</code> &nbsp;·&nbsp;
+        <strong>Effective Date:</strong> December 7, 2026 &nbsp;·&nbsp;
+        <strong>Contact:</strong> <a href="mailto:support@billoq.app">support@billoq.app</a><br />
+        <a href="#en">English Version</a> &nbsp;|&nbsp; <a href="#th">ภาษาไทย (PDPA)</a>
+      </div>
+
+      <!-- ENGLISH SECTION (Primary for Google Play Global Reviewers) -->
+      <section id="en" style="padding:0;">
+        <div class="callout">
+          <strong>Offline-First Privacy Guarantee:</strong> Billoq is built to work <strong>100% offline</strong>. We do <strong>not</strong> require user accounts and we do <strong>not</strong> operate remote developer servers that collect, view, or sell your business profiles, invoices, tax IDs, financial totals, or client lists. All business records stay locally on your device unless you explicitly choose to back them up to your own personal Google Drive or export/share a file.
+        </div>
+
+        <h2>1. Data Stored Locally on Your Device</h2>
+        <p>When you use Billoq, the information you enter is stored exclusively inside an on-device SQLite database and app-private storage on your device:</p>
+        <ul>
+          <li>Business/workspace details (company name, address, tax ID, branch code, logos, signatures, rubber stamps, and bank/PromptPay payment details).</li>
+          <li>Client directory, product/service catalog, rental units, utility meter logs, and business documents (quotations, invoices, tax invoices, receipts, 50 Tawi certificates, contracts, and rent bills).</li>
+          <li>User-attached receipts, payment slips, or document photos.</li>
+        </ul>
+        <p>Billoq sets <code>android:allowBackup="false"</code> so sensitive financial databases are never silently copied to unencrypted system backups.</p>
+
+        <h2>2. Device Permissions &amp; Why We Request Them</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission / API</th>
+                <th>Purpose &amp; User Control</th>
+                <th>Uploaded to Developer Server?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>READ_CONTACTS</code><br />(Optional, on-demand)</td>
+                <td>Requested strictly when you tap <em>"Import from Contacts"</em> to pre-fill a customer's name, phone number, or email into your local Billoq client list. Never accessed in the background.</td>
+                <td><strong>No</strong> — stored only on your device.</td>
+              </tr>
+              <tr>
+                <td>Android Scoped Photo Picker<br />(<code>ACTION_PICK_IMAGES</code>)</td>
+                <td>Used when you pick a business logo, signature, company stamp, payment slip, or document photo. Billoq does <strong>not</strong> request broad gallery permissions (<code>READ_MEDIA_IMAGES</code> is explicitly removed).</td>
+                <td><strong>No</strong> — copied only into your local app workspace.</td>
+              </tr>
+              <tr>
+                <td><code>USE_BIOMETRIC</code><br />(Optional)</td>
+                <td>Powers the optional Biometric App Lock using Android's system biometric prompt. Billoq never reads, accesses, or stores fingerprint or facial biometric data.</td>
+                <td><strong>No</strong> — handled entirely by Android OS.</td>
+              </tr>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>Used only for optional features you initiate: Google Play Billing subscription verification/purchase, Google Play Integrity verification, optional personal Google Drive backup/restore, and opening legal/support links.</td>
+                <td>Only standard Google Play / Google Drive API calls initiated by you.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>3. Optional Third-Party Services</h2>
+        <ul>
+          <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> If you subscribe to Billoq Pro, payment processing, billing history, trials, and cancellations are handled directly by Google Play under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>. Billoq does not collect or store credit card or bank payment credentials.</li>
+          <li><strong>Optional Personal Google Drive Backup (<code>drive.file</code> scope):</strong> Pro users may optionally sign in with Google to save or restore AES-256-GCM encrypted backup files (<code>.tdhbackup</code>) in their own personal Google Drive. Billoq uses the restricted <code>drive.file</code> scope, meaning it can only access backup files created by Billoq itself and cannot read or modify any other files in your Drive.</li>
+          <li><strong>Google Play Integrity API:</strong> Used solely to verify genuine app distribution and prevent unauthorized binary tampering.</li>
+          <li><strong>Sharing &amp; Export:</strong> When you tap Share (PDF, PNG, CSV, XLSX, RD Prep TXT, or local backup), Android's share sheet sends the exported file only to the destination app you choose (e.g., LINE, Email, WhatsApp, or local storage).</li>
+        </ul>
+
+        <h2>4. No Advertising, Tracking, or Data Selling</h2>
+        <p>Billoq contains <strong>zero third-party advertising SDKs</strong>, zero behavioral ad tracking, and does not sell, rent, or trade personal or business data to any third party.</p>
+
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>Because Billoq does not hold user accounts or remote databases of your documents, you have complete control over your data at all times. You can delete workspace records inside the app (<strong>Account / Business → Settings → Reset Workspace Data</strong>), uninstall the app, or remove backup files from your personal Google Drive. Full step-by-step instructions are available on our <a href="../delete-data/">Data Deletion page</a>.</p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>Billoq is a commercial billing, accounting, and contract management tool designed for adults and business operators (18+). It is not directed to children under the age of 13, and we do not knowingly collect personal information from children.</p>
+
+        <h2>7. Changes &amp; Contact</h2>
+        <p>If we update this Privacy Policy, we will post the revised version on this page with an updated effective date. For privacy questions or PDPA/GDPR inquiries, contact us at <a href="mailto:support@billoq.app">support@billoq.app</a>.</p>
+      </section>
+
+      <hr class="lang-divider" />
+
+      <!-- THAI SECTION (PDPA B.E. 2562) -->
+      <section id="th" lang="th" style="padding:0;">
+        <h1>นโยบายความเป็นส่วนตัว (ภาษาไทย)</h1>
+        <div class="callout">
+          <strong>หลักการทำงานแบบออฟไลน์ 100%:</strong> แอปพลิเคชัน <strong>Billoq</strong> (<code>com.billoq.app</code>) ออกแบบให้ทำงานแบบออฟไลน์บนเครื่องของผู้ใช้เป็นหลัก <strong>ไม่มีการบังคับสมัครสมาชิก และไม่มีเซิร์ฟเวอร์ของผู้พัฒนาที่เก็บ ดู หรือขายข้อมูลยอดขาย เอกสาร ใบกำกับภาษี เลขผู้เสียภาษี หรือรายชื่อลูกค้าของคุณ</strong>
+        </div>
+
+        <h2>1. ข้อมูลที่จัดเก็บภายในเครื่องของคุณ</h2>
+        <p>ข้อมูลกิจการ ชื่อบริษัท เลขประจำตัวผู้เสียภาษี โลโก้ ลายเซ็น ตราประทับ รายชื่อลูกค้า รายการสินค้า ห้องเช่า/มิเตอร์น้ำ-ไฟ และเอกสารทุกประเภท จะถูกจัดเก็บในฐานข้อมูล SQLite ภายในเครื่องของคุณเท่านั้น โดยตั้งค่า <code>android:allowBackup="false"</code> เพื่อป้องกันการสำรองข้อมูลทางการเงินแบบไม่ได้เข้ารหัสโดยอัตโนมัติ</p>
+
+        <h2>2. สิทธิ์การเข้าถึงอุปกรณ์และวัตถุประสงค์การใช้งาน</h2>
+        <ul>
+          <li><strong>รายชื่อผู้ติดต่อ (<code>READ_CONTACTS</code>):</strong> ขอสิทธิ์เฉพาะเมื่อคุณกดปุ่ม <em>"นำเข้าจากรายชื่อโทรศัพท์"</em> เพื่อช่วยกรอกชื่อ เบอร์โทร และอีเมลลูกค้าลงในฐานข้อมูลในเครื่องของคุณ ไม่มีการอ่านรายชื่อเบื้องหลังและไม่ส่งออกไปยังเซิร์ฟเวอร์ภายนอก</li>
+          <li><strong>การเลือกรูปภาพ (Android Scoped Photo Picker):</strong> ใช้เฉพาะรูปที่คุณกดเลือกเพื่อใส่โลโก้ ลายเซ็น ตราประทับ สลิปโอนเงิน หรือภาพแนบเอกสาร แอปไม่ได้ขอสิทธิ์เข้าถึงคลังภาพทั้งหมด (<code>READ_MEDIA_IMAGES</code>)</li>
+          <li><strong>ลายนิ้วมือ / ยืนยันตัวตน (<code>USE_BIOMETRIC</code>):</strong> ใช้สำหรับฟีเจอร์ล็อกแอปผ่านระบบความปลอดภัยของ Android โดยตรง แอปไม่สามารถอ่านหรือเก็บข้อมูลชีวมิติของคุณได้</li>
+          <li><strong>อินเทอร์เน็ต (<code>INTERNET</code>):</strong> ใช้เฉพาะเมื่อคุณทำรายการสมัคร/กู้คืนสมาชิก Billoq Pro ผ่าน Google Play Billing, ตรวจสอบความถูกต้องของแอปผ่าน Google Play Integrity API หรือเลือกสำรอง/กู้คืนไฟล์เข้ารหัสขึ้น Google Drive ส่วนตัวของคุณเอง</li>
+        </ul>
+
+        <h2>3. บริการเสริมจาก Google (เฉพาะเมื่อผู้ใช้เลือกใช้งาน)</h2>
+        <ul>
+          <li><strong>Google Play Billing:</strong> การชำระเงิน การทดลองใช้ และการยกเลิก Billoq Pro ดำเนินการผ่านระบบ Google Play โดยตรง แอปไม่ได้เก็บข้อมูลบัตรเครดิตหรือรหัสธนาคารของคุณ</li>
+          <li><strong>Google Drive ส่วนตัว (<code>drive.file</code>):</strong> ผู้ใช้ Pro สามารถเลือกสำรองไฟล์ <code>.tdhbackup</code> ที่เข้ารหัส AES-256-GCM ไว้บน Google Drive ส่วนตัวของตนเองได้ โดยแอปเข้าถึงได้เฉพาะไฟล์สำรองที่สร้างจาก Billoq เท่านั้น ไม่สามารถอ่านไฟล์อื่นใน Drive ของคุณได้</li>
+        </ul>
+
+        <h2>4. สิทธิ์เจ้าของข้อมูลและการลบข้อมูล (PDPA พ.ศ. 2562)</h2>
+        <p>คุณสามารถส่งออก ล้างข้อมูลกิจการ หรือลบข้อมูลทั้งหมดได้ด้วยตนเองตลอดเวลาผ่านเมนู <strong>ตั้งค่า → ล้างข้อมูลในกิจการ</strong> ถอนการติดตั้งแอป หรือดูรายละเอียดเพิ่มเติมที่หน้า <a href="../delete-data/">ขั้นตอนการลบข้อมูล</a> หากมีข้อสงสัยติดต่อได้ที่ <a href="mailto:support@billoq.app">support@billoq.app</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 <strong>Billoq</strong> (<code>com.billoq.app</code>)</div>
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="./">Privacy Policy</a>
+        <a href="../terms/">Terms of Use</a>
+        <a href="../delete-data/">Data Deletion</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
