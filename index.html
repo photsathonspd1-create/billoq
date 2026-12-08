@@ -3,194 +3,587 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Billoq — แอปออกบิล ใบเสนอราคา ใบกำกับภาษี 50 ทวิ ออฟไลน์ 100%</title>
-  <meta name="description" content="Billoq (บิลล็อก) แอปออกเอกสารธุรกิจและภาษีครบ 12 โมดูลบนมือถือ ออฟไลน์ 100% ไม่ต้องสมัครสมาชิก รองรับ VAT 7%, 50 ทวิ, PromptPay QR, ภ.พ.30, RD Prep และโหมดสากล 17 สกุลเงิน" />
-  <link rel="icon" type="image/png" href="./assets/billoq-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/style.css" />
+  <title>Billoq — ออกบิล SME &amp; สารบรรณไทย (Offline-First) | com.billoq.app</title>
+  <meta name="description" content="Billoq (com.billoq.app) — Offline-first Thai SME invoicing, tax billing (12 modules), and Thai Sarabun official document suite (13 letter formats + 48 forms). Local SQLite storage &amp; optional Google Drive backup." />
+  <style>
+    :root {
+      --navy: #001C52;
+      --navy-deep: #00143D;
+      --primary: #2563EB;
+      --primary-dark: #1D4ED8;
+      --sky: #38BDF8;
+      --tint: #EFF6FF;
+      --tint-border: #BFDBFE;
+      --amber-bg: #FFFBEB;
+      --amber-border: #F59E0B;
+      --amber-text: #78350F;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "IBM Plex Sans Thai", "Noto Sans Thai", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .topbar {
+      background: var(--navy-deep);
+      color: #FFFFFF;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #FFFFFF;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: #FFFFFF;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      border: 2px solid var(--tint-border);
+    }
+
+    .brand-name {
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-pkg {
+      display: block;
+      font-size: 12px;
+      color: #BFDBFE;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-link {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      background: #FFFFFF;
+      color: var(--navy);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #103A8C 60%, var(--primary) 100%);
+      color: #FFFFFF;
+      padding: 52px 0 48px;
+      border-bottom: 4px solid var(--sky);
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+      color: #EFF6FF;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 4.2vw, 38px);
+      font-weight: 800;
+      line-height: 1.24;
+      color: #FFFFFF;
+    }
+
+    .hero-lead {
+      margin: 0 0 24px;
+      max-width: 780px;
+      color: #E0ECFF;
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 14.5px;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(0, 20, 61, 0.28);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 14.5px;
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      background: #EFF6FF;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .meta-chip {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 12.5px;
+      color: #FFFFFF;
+    }
+
+    main {
+      padding: 36px 0 64px;
+    }
+
+    .disclaimer-banner {
+      background: var(--amber-bg);
+      border: 1px solid #FDE68A;
+      border-left: 5px solid var(--amber-border);
+      color: var(--amber-text);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 28px;
+      font-size: 14.5px;
+    }
+
+    .disclaimer-banner strong {
+      display: block;
+      font-size: 15.5px;
+      margin-bottom: 6px;
+      color: #78350F;
+    }
+
+    .disclaimer-en {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #FCD34D;
+      font-size: 14px;
+    }
+
+    .section-title {
+      margin: 0 0 6px;
+      color: var(--navy);
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .section-sub {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-bottom: 32px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    .card-tag {
+      display: inline-block;
+      background: var(--tint);
+      color: var(--primary-dark);
+      border: 1px solid var(--tint-border);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18.5px;
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    .card p {
+      margin: 0 0 10px;
+      color: var(--text);
+      font-size: 14.5px;
+    }
+
+    .card p.en {
+      color: var(--muted);
+      font-size: 13.8px;
+      margin-bottom: 12px;
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .card li {
+      margin-bottom: 5px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .doc-link-card {
+      display: block;
+      background: var(--tint);
+      border: 1px solid var(--tint-border);
+      border-radius: 12px;
+      padding: 16px;
+      text-decoration: none;
+      color: var(--navy);
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .doc-link-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .doc-link-card strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+      color: var(--navy);
+    }
+
+    .doc-link-card span {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .support-box {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .support-box h2 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      color: #FFFFFF;
+    }
+
+    .support-box p {
+      margin: 0;
+      color: #DBEAFE;
+      font-size: 14.5px;
+    }
+
+    .support-emails {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .email-pill {
+      display: inline-block;
+      padding: 9px 16px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .email-pill:hover {
+      background: #EFF6FF;
+    }
+
+    code {
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 0 20px 38px;
+    }
+
+    footer a {
+      color: var(--primary-dark);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 36px 0 34px;
+      }
+      .panel, .card, .support-box {
+        padding: 18px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <header class="topbar">
+  <div class="topbar">
     <div class="container topbar-inner">
-      <a class="brand-link" href="./">
-        <img src="./assets/billoq-icon.png" alt="Billoq App Icon" />
-        <span>Billoq</span>
+      <a class="brand" href="./">
+        <div class="brand-mark">BILLOQ</div>
+        <div>
+          <span class="brand-name">Billoq</span>
+          <span class="brand-pkg">com.billoq.app · v1.0.0</span>
+        </div>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#features">ฟีเจอร์เด่น</a>
-        <a href="#modules">12 โมดูล</a>
-        <a href="./privacy/">Privacy Policy</a>
-        <a href="./terms/">Terms</a>
-        <a href="./delete-data/">ลบข้อมูล</a>
+        <a class="nav-link active" href="./">หน้าหลัก / Home</a>
+        <a class="nav-link" href="./privacy/">Privacy Policy</a>
+        <a class="nav-link" href="./privacy/#data-deletion">Data Deletion</a>
+        <a class="nav-link" href="./terms/">Terms of Service</a>
       </nav>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <span class="hero-eyebrow">Android Offline-First Suite · PDPA &amp; Google Play Compliant</span>
+      <h1>Billoq — ออกบิล SME &amp; สารบรรณไทย (Offline-First)</h1>
+      <p class="hero-lead">
+        แอปเดียวครบทั้งระบบออกบิลธุรกิจ ภาษี 50 ทวิ สัญญาเช่า-จ้าง และชุดหนังสือราชการสารบรรณไทยบนมือถือ
+        เก็บข้อมูลในฐานข้อมูล SQLite บนเครื่องของคุณ 100% — พร้อมส่งออก PDF, Word (<code>.docx</code>), CSV และ Excel (<code>.xlsx</code>) แบบออฟไลน์
+        <br />
+        All-in-one offline-first Thai SME invoicing, tax certificates, contracts, and Thai Sarabun document formatting suite stored locally on your device.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="./privacy/">นโยบายความเป็นส่วนตัว / Privacy Policy</a>
+        <a class="btn-secondary" href="./terms/">ข้อกำหนดการใช้งาน / Terms of Service</a>
+        <a class="btn-secondary" href="./privacy/#data-deletion">การลบข้อมูล / Data Deletion</a>
+      </div>
+      <div class="meta-strip">
+        <span class="meta-chip">12 โมดูลธุรกิจ SME &amp; ภาษี</span>
+        <span class="meta-chip">13 แบบสารบรรณ + 48 ฟอร์ม + 4 ชุดจัดซื้อ</span>
+        <span class="meta-chip">100% Offline SQLite</span>
+        <span class="meta-chip">Optional Google Drive (drive.file)</span>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero">
-      <div class="hero-card">
-        <div>
-          <div class="hero-badge">📱 Android Offline-First · com.billoq.app</div>
-          <h1>ออกบิล ใบเสนอราคา ใบกำกับภาษี 50 ทวิ จากมือถือได้ใน 30 วินาที</h1>
-          <p class="lead">
-            <strong>Billoq (บิลล็อก)</strong> เปลี่ยนมือถือให้เป็นสำนักงานออกบิลและภาษีพกพาสำหรับฟรีแลนซ์ ร้านค้า SME ผู้รับเหมา และเจ้าของหอพัก — ทำงาน<strong>ออฟไลน์ 100%</strong> ไม่บังคับสมัครสมาชิก ข้อมูลธุรกิจอยู่ในเครื่องของคุณเองทั้งหมด
-          </p>
-          <div class="hero-pills">
-            <span class="hero-pill">🔒 Offline-First 100%</span>
-            <span class="hero-pill">🇹🇭 VAT 7% · 50 ทวิ · ภ.พ.30 · RD Prep</span>
-            <span class="hero-pill">🌍 Global Mode 17 สกุลเงิน</span>
-            <span class="hero-pill">📲 PromptPay QR + แชร์ LINE 1 แตะ</span>
-          </div>
-          <div class="hero-actions">
-            <a class="btn btn-white" href="#modules">ดูครบทั้ง 12 เอกสาร</a>
-            <a class="btn btn-ghost" href="./privacy/">นโยบายความเป็นส่วนตัว</a>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <img class="hero-icon" src="./assets/billoq-icon.png" alt="Billoq 3D Document Icon" />
-          <div class="hero-meta">Billoq · Offline Business &amp; Tax Suite<br />Thailand Pack + Global Pack</div>
-        </div>
+    <section class="disclaimer-banner" aria-label="Non-Government Disclaimer">
+      <strong>ข้อสงวนสิทธิ์สำคัญ — ไม่ใช่แอปของหน่วยงานราชการ (Non-Government Affiliation Disclaimer)</strong>
+      Billoq เป็นแอปพลิเคชันเครื่องมือเพิ่มประสิทธิภาพการทำงานส่วนบุคคลและธุรกิจเอกชน
+      <strong>ไม่มีความเกี่ยวข้อง ไม่ได้รับการรับรอง ไม่ได้รับอนุญาต และไม่ใช่บริการอย่างเป็นทางการของรัฐบาลไทย กรมสรรพากร กรมบัญชีกลาง สำนักนายกรัฐมนตรี หรือหน่วยงานราชการใดๆ</strong>
+      แบบฟอร์มและรูปแบบเอกสารสารบรรณมีไว้เพื่อช่วยจัดรูปแบบเอกสารออฟไลน์ให้สะดวกแก่ผู้ใช้งานเท่านั้น โดยผู้ใช้งานควรตรวจสอบความถูกต้องตามระเบียบและกฎหมายก่อนนำไปใช้งานจริง
+      <div class="disclaimer-en">
+        <strong>English Notice:</strong> Billoq is an independent private productivity application and is <strong>NOT affiliated with, endorsed by, or an official service of the Royal Thai Government, the Revenue Department, the Comptroller General's Department, the Office of the Prime Minister, or any government agency</strong>.
       </div>
     </section>
 
-    <section id="features">
-      <div class="section-head">
-        <h2>Billoq ช่วยแก้ปัญหาอะไรให้คนทำธุรกิจ?</h2>
-        <p>ออกแบบจากงานจริงของฟรีแลนซ์ ร้านค้า SME ผู้รับเหมา และเจ้าของหอพักในไทย</p>
-      </div>
-      <div class="grid-3">
-        <article class="card">
-          <h3>⚡ ปิดการขายไว ส่งเข้า LINE ใน 30 วิ</h3>
-          <p>ออกใบเสนอราคาพร้อมโลโก้ ลายเซ็น และตราประทับบริษัท ส่งออก PDF คมชัดหรือรูป PNG เข้า LINE ใน 1 แตะ แล้วแปลงเป็นใบแจ้งหนี้/ใบกำกับภาษีต่อได้ทันทีไม่ต้องพิมพ์ซ้ำ</p>
-        </article>
-        <article class="card">
-          <h3>💳 เก็บเงินไวด้วย PromptPay QR + สแกนสลิป</h3>
-          <p>สร้างคิวอาร์พร้อมเพย์ตรงยอดท้ายบิลให้ลูกค้าสแกนจ่ายทันที แนบสลิปโอนเงินพร้อมอ่าน Mini-QR ธนาคารไทยแบบออฟไลน์ และติดตามอายุลูกหนี้ค้างรับ (AR Aging)</p>
-        </article>
-        <article class="card">
-          <h3>🧾 ภาษีเป๊ะ ส่งงานนักบัญชีในคลิกเดียว</h3>
-          <p>คำนวณ VAT 7% แยกนอก/รวมใน, หัก ณ ที่จ่าย, ตรวจเลขผู้เสียภาษี 13 หลัก (Mod-11) และส่งออกรายงานภาษีขาย ภ.พ.30 (.xlsx/.csv) + ไฟล์ RD Prep ภ.ง.ด. 3/53 (.txt)</p>
-        </article>
-        <article class="card">
-          <h3>🏢 ครบถึงงานหอพัก &amp; สัญญา สคบ. 2568</h3>
-          <p>จดมิเตอร์น้ำ-ไฟและยกยอดมิเตอร์เดือนก่อนอัตโนมัติใน 1 แตะ ออกบิลค่าเช่าส่ง LINE ผู้เช่า พร้อมสัญญาจ้างทำของและสัญญาเช่าที่เตือนเกณฑ์ สคบ. 2568</p>
-        </article>
-        <article class="card">
-          <h3>🔐 ความลับธุรกิจอยู่ในเครื่องคุณ 100%</h3>
-          <p>ไม่มีเซิร์ฟเวอร์เก็บยอดขายหรือรายชื่อลูกค้าของคุณ ล็อกแอปด้วยลายนิ้วมือได้ และสำรองข้อมูลเข้ารหัส AES-256-GCM เก็บเองในเครื่องฟรี หรือขึ้น Google Drive ส่วนตัว</p>
-        </article>
-        <article class="card">
-          <h3>🌍 ใช้ได้ทั้งไทยและลูกค้าต่างชาติ</h3>
-          <p>สลับโหมดประเทศไทย (พ.ศ., เลข 13 หลัก, VAT 7%) เป็นโหมดสากล (ค.ศ., 17 สกุลเงิน USD/EUR/GBP/SGD/JPY ฯลฯ และตั้งอัตรา VAT/GST เอง) ได้ทันทีในหน้าตั้งค่า</p>
-        </article>
+    <h2 class="section-title">ความสามารถหลักของ Billoq / Core Capabilities</h2>
+    <p class="section-sub">ออกแบบมาเพื่อความรวดเร็ว ความเป็นส่วนตัว และมาตรฐานเอกสารไทยครบทั้งฝั่งธุรกิจและธุรการ</p>
+
+    <div class="grid-2">
+      <article class="card">
+        <span class="card-tag">Business &amp; Tax</span>
+        <h2>12 เอกสารธุรกิจ SME &amp; ภาษีไทย</h2>
+        <p>ครบวงจรตั้งแต่เสนอราคาจนถึงรับเงินและภาษีหัก ณ ที่จ่าย พร้อมคำนวณ VAT 7% และ QR พร้อมเพย์</p>
+        <p class="en">12 Thai SME billing, tax, and rental modules with PromptPay QR, automatic VAT 7% &amp; WHT math, and instant A4 PDF / LINE-ready PNG / CSV / XLSX exports.</p>
+        <ul>
+          <li>QT ใบเสนอราคา, DO ใบส่งของ, IV ใบแจ้งหนี้, BN ใบวางบิล</li>
+          <li>TIV/RE ใบกำกับภาษี/ใบเสร็จ, CRV ใบสำคัญรับเงิน, CN/DN, PO ใบสั่งซื้อ</li>
+          <li>WHT50 หนังสือรับรอง 50 ทวิ, สัญญาจ้าง (CON_SVC), สัญญาเช่า สคบ. 2568 (CON_RENT) &amp; บิลค่าเช่า/มิเตอร์ (RENT_BILL)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="card-tag">Sarabun &amp; Forms</span>
+        <h2>13 หนังสือสารบรรณ + 48 แบบฟอร์มโครงสร้าง</h2>
+        <p>จัดหน้าตามระเบียบงานสารบรรณ (THSarabunNew 16pt, ระยะขอบ 3.0 / 1.5 ซม.) ส่งออก PDF และ Word <code>.docx</code></p>
+        <p class="en">13 Thai Sarabun letter formats, 4 procurement mission bundles (including W727), and 48 structured official forms across 10 categories with PDF &amp; editable Word (<code>.docx</code>) export.</p>
+        <ul>
+          <li>หนังสือภายนอก, บันทึกข้อความ, หนังสือประทับตรา, คำสั่ง, ประกาศ, ระเบียบ, TOR, รายงานประชุม ฯลฯ</li>
+          <li>4 ชุดภารกิจจัดซื้อจัดจ้าง (ว 727, ข้อ 213, ข้อ 214–218, ข้อ 182 / ว 122)</li>
+          <li>ปุ่มสลับเลขไทย (๑ ๒ ๓) &amp; อารบิก + 3 โหมดหัวกระดาษปลอดภัย (อัปโหลดตราเอง / กระดาษครุฑสำเร็จรูป / ไม่มีตรา)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="card-tag">Privacy by Architecture</span>
+        <h2>ออฟไลน์ 100% บน SQLite ในเครื่อง</h2>
+        <p>ข้อมูลบิล ลูกค้า เลขผู้เสียภาษี ยอดเงิน และเนื้อหาเอกสารทั้งหมดเก็บเฉพาะในเครื่องของคุณ ไม่เคยถูกอัปโหลดขึ้นเซิร์ฟเวอร์ผู้พัฒนา</p>
+        <p class="en">Strict Offline-First SQLite storage on your Android device. Zero mandatory cloud accounts, zero third-party ad networks, and optional local Biometric App Lock (<code>USE_BIOMETRIC</code>).</p>
+        <ul>
+          <li>ทำงานได้เต็มรูปแบบแม้ไม่มีอินเทอร์เน็ต</li>
+          <li>ไม่มีโฆษณา และไม่ขายหรือแลกเปลี่ยนข้อมูลส่วนบุคคล</li>
+          <li>Firebase Crashlytics &amp; Analytics ใช้เฉพาะการวินิจฉัยแบบไม่ระบุตัวตน (Zero PII &amp; Zero Invoice Data)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="card-tag">Opt-In Cloud Control</span>
+        <h2>สำรองข้อมูล Google Drive แบบกดเอง (<code>drive.file</code>)</h2>
+        <p>เชื่อมต่อสำรองข้อมูลไปยัง Google Drive ส่วนตัวของคุณได้ในคลิกเดียวเมื่อคุณต้องการเท่านั้น</p>
+        <p class="en">Optional 1-tap backup strictly to your personal Google Drive using the narrow <code>https://www.googleapis.com/auth/drive.file</code> scope — Billoq can access only the backup files it creates.</p>
+        <ul>
+          <li>เปิดใช้งานเฉพาะเมื่อผู้ใช้กดเชื่อมต่อด้วยตนเอง</li>
+          <li>ลบไฟล์สำรองหรือเพิกถอนสิทธิ์ได้ตลอดเวลาผ่าน Google Account</li>
+          <li>โควตาฟรีสายหลัก 5 เอกสาร/เดือน หรืออัปเกรดผ่าน Google Play Billing (SME / Sarabun / All-in-One)</li>
+        </ul>
+      </article>
+    </div>
+
+    <section class="panel" aria-label="Compliance and Legal Documents">
+      <h2 class="section-title">เอกสารกฎหมายและความเป็นส่วนตัว / Legal &amp; Compliance</h2>
+      <p class="section-sub">ลิงก์โดยตรงสำหรับผู้ใช้งานและข้อมูลอ้างอิง Google Play Store (<code>com.billoq.app</code>)</p>
+      <div class="links-grid">
+        <a class="doc-link-card" href="./privacy/">
+          <strong>Privacy Policy / นโยบายความเป็นส่วนตัว</strong>
+          <span><code>./privacy/</code> — PDPA Thailand &amp; Google Play Data Safety (TH + EN)</span>
+        </a>
+        <a class="doc-link-card" href="./privacy/#data-deletion">
+          <strong>Data Deletion Guide / คู่มือลบข้อมูล</strong>
+          <span><code>./privacy/#data-deletion</code> — ขั้นตอนลบข้อมูลในเครื่อง, Drive และคำขอ PDPA</span>
+        </a>
+        <a class="doc-link-card" href="./terms/">
+          <strong>Terms of Service / ข้อกำหนดการใช้งาน</strong>
+          <span><code>./terms/</code> — Ownership, Free Tier, Play Subscriptions &amp; IP Notice (TH + EN)</span>
+        </a>
       </div>
     </section>
 
-    <section id="modules">
-      <div class="section-head">
-        <h2>ครบ 12 โมดูลเอกสารธุรกิจในแอปเดียว</h2>
-        <p>เทมเพลต PDF มืออาชีพ 8 แบบ (เอกสารการค้า) + 3 แบบ (บิลค่าเช่า) + ฟอร์มราชการขาว-ดำ พร้อมเลือกสีแบรนด์เองได้</p>
+    <section class="support-box" aria-label="Developer Support">
+      <div>
+        <h2>ติดต่อผู้พัฒนา / Developer Support</h2>
+        <p>สอบถามการใช้งาน แจ้งปัญหา หรือยื่นคำขอลบข้อมูลตาม PDPA ได้ที่อีเมลฝ่ายสนับสนุนอย่างเป็นทางการ</p>
       </div>
-      <div class="grid-3">
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">QT</span><span class="tag tag-free">FREE</span></div>
-          <h3>ใบเสนอราคา (Quotation)</h3>
-          <p>แปลงเป็นใบแจ้งหนี้หรือใบกำกับภาษีได้ใน 1 แตะ</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">IV</span><span class="tag tag-free">FREE</span></div>
-          <h3>ใบแจ้งหนี้ (Invoice)</h3>
-          <p>พร้อม PromptPay QR และบันทึกการรับชำระ/สลิป</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">DO</span><span class="tag tag-free">FREE</span></div>
-          <h3>ใบส่งของ (Delivery Note)</h3>
-          <p>ระบุรายการส่งมอบสินค้าพร้อมช่องลงชื่อผู้รับของ</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">CRV</span><span class="tag tag-free">FREE</span></div>
-          <h3>ใบสำคัญรับเงิน (Cash Receipt)</h3>
-          <p>แบบฟอร์มมาตรฐานขาว-ดำสำหรับผู้รับเงินบุคคลธรรมดา/ร้านค้า</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">RENT</span><span class="tag tag-free">FREE (5 ห้อง)</span></div>
-          <h3>บิลค่าเช่า &amp; น้ำ-ไฟหอพัก</h3>
-          <p>คำนวณหน่วยน้ำ-ไฟและยกยอดมิเตอร์รายเดือนอัตโนมัติ</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">TIV/RE</span><span class="tag tag-pro">PRO</span></div>
-          <h3>ใบกำกับภาษีเต็มรูป / ใบเสร็จ</h3>
-          <p>รองรับ ม.86/4 ครบถ้วน ต้นฉบับ + สำเนา และรายงาน ภ.พ.30</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">BN</span><span class="tag tag-pro">PRO</span></div>
-          <h3>ใบวางบิล (Billing Note)</h3>
-          <p>รวมหลายใบแจ้งหนี้วางบิลพร้อมวันนัดชำระชัดเจน</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">WHT</span><span class="tag tag-pro">PRO</span></div>
-          <h3>50 ทวิ (Withholding Tax)</h3>
-          <p>แบบฟอร์มหนังสือรับรองหัก ณ ที่จ่าย พร้อมส่งออก RD Prep</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">CN/DN</span><span class="tag tag-pro">PRO</span></div>
-          <h3>ใบลดหนี้ / ใบเพิ่มหนี้</h3>
-          <p>อ้างอิงเอกสารใบกำกับภาษีเดิมและเหตุผลการปรับยอด</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">PO</span><span class="tag tag-pro">PRO</span></div>
-          <h3>ใบสั่งซื้อ (Purchase Order)</h3>
-          <p>ออกใบสั่งซื้อส่งคู่ค้า/ซัพพลายเออร์เป็นระเบียบ</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">SVC</span><span class="tag tag-pro">PRO</span></div>
-          <h3>สัญญาจ้างทำของ</h3>
-          <p>กำหนดขอบเขตงาน งวดชำระ และลงลายมือชื่อคู่สัญญา</p>
-        </div>
-        <div class="card">
-          <div class="module-chip-row"><span class="tag tag-code">CON_RENT</span><span class="tag tag-pro">PRO</span></div>
-          <h3>สัญญาเช่าที่พักอาศัย</h3>
-          <p>รองรับข้อกำหนดและตัวช่วยเตือนเกณฑ์ สคบ. 2568</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="section-head">
-        <h2>เอกสารกฎหมายและการติดต่อ (Legal &amp; Support)</h2>
-        <p>Billoq (`com.billoq.app`) ยึดมั่นความโปร่งใสและความเป็นส่วนตัวของผู้ใช้งานตามมาตรฐาน Google Play และ พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล (PDPA)</p>
-      </div>
-      <div class="grid-3">
-        <div class="card">
-          <h3>🔒 Privacy Policy</h3>
-          <p>คำชี้แจงการจัดเก็บข้อมูลแบบออฟไลน์และสิทธิ์ Android ทุกข้ออย่างโปร่งใส (ไทย / EN)</p>
-          <p style="margin-top:12px;"><a href="./privacy/">อ่านนโยบายความเป็นส่วนตัว →</a></p>
-        </div>
-        <div class="card">
-          <h3>📄 Terms of Use</h3>
-          <p>เงื่อนไขการใช้งาน การสมัครสมาชิกผ่าน Google Play และสิทธิ์ดูเอกสารเดิมตลอดชีพ</p>
-          <p style="margin-top:12px;"><a href="./terms/">อ่านข้อกำหนดการใช้งาน →</a></p>
-        </div>
-        <div class="card">
-          <h3>🗑️ Data Deletion</h3>
-          <p>ขั้นตอนลบข้อมูลกิจการและไฟล์สำรองบนเครื่องหรือ Google Drive ของคุณเอง</p>
-          <p style="margin-top:12px;"><a href="./delete-data/">ดูวิธีลบข้อมูลทั้งหมด →</a></p>
-        </div>
+      <div class="support-emails">
+        <a class="email-pill" href="mailto:photsathon.spd@gmail.com">photsathon.spd@gmail.com</a>
+        <a class="email-pill" href="mailto:photsathon.spd1@gmail.com">photsathon.spd1@gmail.com</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <div>© 2026 <strong>Billoq</strong> (<code>com.billoq.app</code>) · Contact: <a href="mailto:support@billoq.app">support@billoq.app</a></div>
-      <div class="footer-links">
-        <a href="./privacy/">Privacy Policy</a>
-        <a href="./terms/">Terms of Use</a>
-        <a href="./delete-data/">Data Deletion</a>
-      </div>
-    </div>
+    &copy; 2026 Billoq (<code>com.billoq.app</code>). Offline-First Business &amp; Document Suite. ·
+    <a href="./privacy/">Privacy Policy</a> ·
+    <a href="./privacy/#data-deletion">Data Deletion</a> ·
+    <a href="./terms/">Terms of Service</a>
   </footer>
 </body>
 </html>
