@@ -1,156 +1,635 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Billoq (com.billoq.app)</title>
-  <meta name="description" content="Official Privacy Policy for Billoq (com.billoq.app) — Offline-First Business Document, Invoice &amp; Tax Suite. Bilingual English &amp; Thai." />
-  <link rel="icon" type="image/png" href="../assets/billoq-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/style.css" />
+  <title>Privacy Policy / นโยบายความเป็นส่วนตัว — Billoq (com.billoq.app)</title>
+  <meta name="description" content="Privacy Policy for Billoq (com.billoq.app) — Offline-first Thai SME Billing, Tax & Official Sarabun Document App. PDPA & Google Play Data Safety compliant." />
+  <style>
+    :root {
+      --primary: #2563EB;
+      --primary-dark: #1D4ED8;
+      --navy: #001C52;
+      --tint: #EFF6FF;
+      --tint-border: #BFDBFE;
+      --mint: #10B981;
+      --mint-bg: #ECFDF5;
+      --amber-bg: #FFFBEB;
+      --amber-border: #FDE68A;
+      --amber-text: #92400E;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #1E293B;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "IBM Plex Sans Thai", "Noto Sans Thai", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #1750C4 55%, var(--primary) 100%);
+      color: #FFFFFF;
+      padding: 44px 20px 38px;
+      border-bottom: 4px solid #38BDF8;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      box-shadow: 0 6px 18px rgba(0, 28, 82, 0.32);
+      border: 2px solid #BFDBFE;
+    }
+
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-pkg {
+      font-size: 12.5px;
+      color: #BFDBFE;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .lang-nav {
+      display: inline-flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-pill {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+
+    .lang-pill:hover,
+    .lang-pill.active {
+      background: #FFFFFF;
+      color: var(--navy);
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 800;
+      line-height: 1.28;
+    }
+
+    .hero-sub {
+      margin: 0;
+      color: #DBEAFE;
+      font-size: 15px;
+      max-width: 720px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .meta-chip {
+      background: rgba(239, 246, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 12.5px;
+      color: #EFF6FF;
+    }
+
+    main {
+      padding: 28px 20px 64px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    .summary-card strong {
+      display: block;
+      color: var(--navy);
+      font-size: 14.5px;
+      margin-bottom: 5px;
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(22px, 4vw, 36px);
+      margin-bottom: 28px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+
+    .section-badge {
+      display: inline-block;
+      background: var(--tint);
+      color: var(--primary-dark);
+      border: 1px solid var(--tint-border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--navy);
+      font-size: 24px;
+      font-weight: 800;
+      border-bottom: 2px solid var(--tint);
+      padding-bottom: 10px;
+    }
+
+    h3 {
+      margin: 26px 0 10px;
+      color: var(--navy);
+      font-size: 17.5px;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul, ol {
+      margin: 8px 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .callout {
+      background: var(--tint);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14.5px;
+    }
+
+    .callout.disclaimer {
+      background: var(--amber-bg);
+      border-left-color: #D97706;
+      border: 1px solid var(--amber-border);
+      border-left-width: 4px;
+      color: var(--amber-text);
+    }
+
+    .callout.pdpa {
+      background: var(--mint-bg);
+      border-left-color: var(--mint);
+      color: #065F46;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 600px;
+    }
+
+    th {
+      background: var(--tint);
+      color: var(--navy);
+      text-align: left;
+      font-weight: 700;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--tint-border);
+    }
+
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    code {
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .contact-box {
+      background: var(--tint);
+      border: 1px solid var(--tint-border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 16px;
+    }
+
+    .placeholder-tag {
+      display: inline-block;
+      background: #FEF3C7;
+      color: #92400E;
+      border: 1px dashed #F59E0B;
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 13.5px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 12px 20px 36px;
+    }
+
+    a {
+      color: var(--primary-dark);
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 28px 16px 26px;
+      }
+      main {
+        padding: 20px 14px 48px;
+      }
+      .policy-section {
+        padding: 18px 16px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand-link" href="../">
-        <img src="../assets/billoq-icon.png" alt="Billoq App Icon" />
-        <span>Billoq</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../">หน้าแรก</a>
-        <a class="active" href="./">Privacy Policy</a>
-        <a href="../terms/">Terms</a>
-        <a href="../delete-data/">Data Deletion</a>
-      </nav>
+  <!--
+    DEPLOYMENT NOTE (Free Hosting on GitHub Pages or Cloudflare Pages):
+    Before publishing this page live, replace the placeholder fields marked with
+    class="placeholder-tag" (Developer/Company Name, Support Email, and Privacy URL)
+    with your active developer details. Both Thai (#th) and English (#en) versions
+    are rendered in full inside the DOM for Google Play Console compliance verification.
+  -->
+
+  <header class="hero">
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand-badge">
+          <div class="brand-mark">BILLOQ</div>
+          <div>
+            <div class="brand-title">Billoq — นโยบายความเป็นส่วนตัว / Privacy Policy</div>
+            <div class="brand-pkg">Android Package ID: com.billoq.app</div>
+          </div>
+        </div>
+        <nav class="lang-nav" aria-label="Language navigation">
+          <a class="lang-pill active" href="#th">ภาษาไทย (TH)</a>
+          <a class="lang-pill" href="#en">English (EN)</a>
+          <a class="lang-pill" href="#data-deletion">การลบข้อมูล / Data Deletion</a>
+        </nav>
+      </div>
+      <h1>ความโปร่งใสและการคุ้มครองข้อมูลส่วนบุคคล (PDPA &amp; Google Play Compliant)</h1>
+      <p class="hero-sub">
+        Billoq ออกแบบตามสถาปัตยกรรม <strong>Offline-First</strong>: ข้อมูลธุรกิจ บิล ใบกำกับภาษี สัญญา และเอกสารสารบรรณของคุณถูกจัดเก็บไว้ภายในเครื่องของคุณเท่านั้น ไม่มีการอัปโหลดเนื้อหาเอกสารไปยังเซิร์ฟเวอร์ของเรา
+      </p>
+      <div class="meta-strip">
+        <span class="meta-chip">มีผลบังคับใช้ / Effective Date: 2026-12-07</span>
+        <span class="meta-chip">PDPA (พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562)</span>
+        <span class="meta-chip">Google Play Data Safety Ready</span>
+      </div>
     </div>
   </header>
 
-  <main class="container doc-shell">
-    <article class="doc-card">
-      <h1>Privacy Policy / นโยบายความเป็นส่วนตัว</h1>
-      <div class="doc-meta">
-        <strong>App Name:</strong> Billoq &nbsp;·&nbsp;
-        <strong>Android Package ID:</strong> <code>com.billoq.app</code> &nbsp;·&nbsp;
-        <strong>Effective Date:</strong> December 7, 2026 &nbsp;·&nbsp;
-        <strong>Contact:</strong> <a href="mailto:support@billoq.app">support@billoq.app</a><br />
-        <a href="#en">English Version</a> &nbsp;|&nbsp; <a href="#th">ภาษาไทย (PDPA)</a>
+  <main class="container">
+    <section class="summary-grid" aria-label="Privacy highlights">
+      <div class="summary-card">
+        <strong>1. เก็บข้อมูลในเครื่อง 100% (Local SQLite)</strong>
+        <p>ข้อมูลโปรไฟล์กิจการ บิล ใบเสร็จ หัก ณ ที่จ่าย สัญญา และเอกสารราชการ เก็บใน SQLite บนอุปกรณ์ของคุณเท่านั้น เซิร์ฟเวอร์ของ Billoq ไม่เคยอ่านหรือเก็บข้อมูลเหล่านี้</p>
+      </div>
+      <div class="summary-card">
+        <strong>2. Google Drive Backup แบบเลือกเอง</strong>
+        <p>สำรองไฟล์ไปยัง Google Drive ส่วนตัวของคุณเองเมื่อคุณกดเชื่อมต่อเท่านั้น (สิทธิ์ <code>drive.file</code> จำกัดเฉพาะโฟลเดอร์สำรองข้อมูลของแอป)</p>
+      </div>
+      <div class="summary-card">
+        <strong>3. Firebase ระบุตัวตนไม่ได้ (Zero PII)</strong>
+        <p>ใช้ Crashlytics, Analytics และ Remote Config เฉพาะข้อมูลเสถียรภาพและสถิติการใช้งานแบบไม่ระบุตัวตน ไม่มีการเก็บชื่อลูกค้า เลขภาษี หรือยอดบิล</p>
+      </div>
+      <div class="summary-card">
+        <strong>4. ไม่มีโฆษณา / ไม่ขายข้อมูล</strong>
+        <p>ไม่มีการแสดงโฆษณาจากเครือข่ายโฆษณาภายนอก และไม่ขาย แลกเปลี่ยน หรือเปิดเผยข้อมูลส่วนบุคคลแก่บุคคลที่สามเพื่อการตลาด</p>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- THAI SECTION                                                          -->
+    <!-- ===================================================================== -->
+    <article id="th" class="policy-section" lang="th">
+      <span class="section-badge">ภาษาไทย · PDPA Thailand (พ.ศ. 2562)</span>
+      <h2>นโยบายความเป็นส่วนตัวของแอปพลิเคชัน Billoq</h2>
+
+      <p>
+        นโยบายความเป็นส่วนตัวฉบับนี้อธิบายวิธีที่แอปพลิเคชัน <strong>Billoq</strong> (รหัสแพ็กเกจ <code>com.billoq.app</code>) ซึ่งพัฒนาและดูแลโดย
+        <span class="placeholder-tag">[ชื่อผู้พัฒนา / บริษัทของคุณ — Developer / Company Name]</span> (“ผู้พัฒนา” หรือ “เรา”)
+        จัดเก็บ ใช้ เปิดเผย และคุ้มครองข้อมูลของคุณสอดคล้องกับ<strong>พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)</strong> และข้อกำหนดด้านความปลอดภัยของข้อมูลของ <strong>Google Play</strong>
+      </p>
+
+      <div class="callout disclaimer">
+        <strong>ข้อสงวนสิทธิ์สำคัญ (ไม่ใช่แอปของหน่วยงานราชการ):</strong>
+        Billoq เป็นแอปพลิเคชันเครื่องมือเพิ่มประสิทธิภาพการทำงานส่วนบุคคลและธุรกิจเอกชน <strong>ไม่มีความเกี่ยวข้อง ไม่ได้รับการรับรอง และไม่ใช่แอปพลิเคชันอย่างเป็นทางการของรัฐบาลไทย กรมสรรพากร กรมบัญชีกลาง สำนักนายกรัฐมนตรี หรือหน่วยงานราชการใดๆ</strong> แบบฟอร์มและรูปแบบเอกสารสารบรรณมีไว้เพื่อช่วยจัดรูปแบบเอกสารออฟไลน์ให้สะดวกแก่ผู้ใช้งานเท่านั้น
       </div>
 
-      <!-- ENGLISH SECTION (Primary for Google Play Global Reviewers) -->
-      <section id="en" style="padding:0;">
-        <div class="callout">
-          <strong>Offline-First Privacy Guarantee:</strong> Billoq is built to work <strong>100% offline</strong>. We do <strong>not</strong> require user accounts and we do <strong>not</strong> operate remote developer servers that collect, view, or sell your business profiles, invoices, tax IDs, financial totals, or client lists. All business records stay locally on your device unless you explicitly choose to back them up to your own personal Google Drive or export/share a file.
-        </div>
+      <h3>1. ข้อมูลที่จัดเก็บเฉพาะบนอุปกรณ์ของคุณ (100% Local On-Device Storage)</h3>
+      <p>Billoq ทำงานแบบ <strong>Offline-First</strong> ข้อมูลทางธุรกิจและการเงินทั้งหมดต่อไปนี้จะถูกบันทึกไว้เฉพาะในฐานข้อมูล SQLite และพื้นที่จัดเก็บภายในอุปกรณ์ของคุณเองเท่านั้น:</p>
+      <ul>
+        <li>ข้อมูลกิจการ/หน่วยงาน: ชื่อร้าน/บริษัท เลขประจำตัวผู้เสียภาษี ที่อยู่ เบอร์โทรศัพท์ พร้อมเพย์ (PromptPay ID) โลโก้ร้าน ลายเซ็น และตราหัวกระดาษที่คุณอัปโหลดเอง</li>
+        <li>ข้อมูลคู่ค้าและลูกค้า: ชื่อผู้ติดต่อ ที่อยู่ เลขผู้เสียภาษี เบอร์โทร และอีเมล (รวมถึงข้อมูลรายชื่อที่คุณกดเลือกนำเข้าด้วยตนเองจากสมุดโทรศัพท์)</li>
+        <li>เนื้อหาเอกสารทั้งหมด: ใบเสนอราคา (QT), ใบส่งของ (DO), ใบแจ้งหนี้ (IV), ใบวางบิล (BN), ใบกำกับภาษี/ใบเสร็จรับเงิน (TIV/RE), ใบสำคัญรับเงิน (CRV), หนังสือรับรองหัก ณ ที่จ่าย 50 ทวิ (WHT50), ใบลดหนี้/เพิ่มหนี้ (CN/DN), ใบสั่งซื้อ (PO), สัญญาจ้าง (CON_SVC), สัญญาเช่า สคบ. 2568 (CON_RENT), บิลค่าเช่า/มิเตอร์ (RENT_BILL), หนังสือราชการตามระเบียบงานสารบรรณ 13 ประเภท, ชุดจัดซื้อจัดจ้าง 4 ภารกิจ (ว 727) และแบบฟอร์มโครงสร้าง 48 แบบฟอร์ม รวมถึงไฟล์ PDF, Word (<code>.docx</code>), CSV และ XLSX ที่คุณส่งออก</li>
+      </ul>
+      <div class="callout">
+        <strong>คำรับรองเรื่องความเป็นส่วนตัวของข้อมูลการเงิน:</strong> เซิร์ฟเวอร์ของผู้พัฒนา <strong>ไม่เคยเก็บรวบรวม อ่าน อัปโหลด หรือเข้าถึง</strong> เนื้อหาเอกสาร รายได้ ยอดเงินในบิล เลขบัตรประชาชน/เลขผู้เสียภาษี หรือรายชื่อลูกค้าของคุณแต่อย่างใด
+      </div>
 
-        <h2>1. Data Stored Locally on Your Device</h2>
-        <p>When you use Billoq, the information you enter is stored exclusively inside an on-device SQLite database and app-private storage on your device:</p>
+      <h3>2. การสำรองข้อมูลไปยัง Google Drive ของคุณเอง (Optional Cloud Backup)</h3>
+      <p>หากคุณ<strong>เลือกเปิดใช้งานด้วยตนเอง</strong>ในการเชื่อมต่อบัญชี Google เพื่อสำรองข้อมูลไปยัง Google Drive:</p>
+      <ul>
+        <li>แอปจะขอสิทธิ์ Google Sign-In (ชื่อ อีเมลบัญชี Google และรูปโปรไฟล์เพื่อแสดงสถานะบัญชีที่เชื่อมต่อในเครื่อง) และขอสิทธิ์เฉพาะขอบเขต <code>https://www.googleapis.com/auth/drive.file</code> เท่านั้น</li>
+        <li>ขอบเขต <code>drive.file</code> จำกัดให้แอปเข้าถึงได้<strong>เฉพาะไฟล์สำรองข้อมูลที่แอปสร้างขึ้นเอง</strong>ในโฟลเดอร์สำรองข้อมูลบน Google Drive ส่วนตัวของคุณ แอปไม่สามารถอ่าน ลบ หรือเข้าถึงไฟล์อื่นๆ ใน Google Drive ของคุณได้</li>
+        <li>ไฟล์สำรองข้อมูลจะถูกเก็บไว้ในบัญชี Google Drive ของคุณโดยตรง ไม่ได้ถูกส่งผ่านหรือจัดเก็บบนเซิร์ฟเวอร์ของ Billoq</li>
+      </ul>
+
+      <h3>3. การใช้บริการ Firebase เพื่อเสถียรภาพและปรับปรุงแอป (Zero PII Diagnostics)</h3>
+      <p>เพื่อรักษาเสถียรภาพ ความปลอดภัย และการอัปเดตเวอร์ชัน แอปอาจใช้บริการ <strong>Google Firebase</strong> ดังต่อไปนี้โดย<strong>ไม่ส่งข้อมูลระบุตัวตน (Zero PII) และไม่ส่งข้อมูลบิลหรือเอกสาร</strong>:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>บริการ</th>
+              <th>ข้อมูลที่ประมวลผล</th>
+              <th>วัตถุประสงค์</th>
+              <th>เก็บข้อมูลส่วนบุคคล / ข้อมูลบิลหรือไม่</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Firebase Crashlytics</strong></td>
+              <td>บันทึกข้อผิดพลาดเมื่อแอปปิดตัว (Crash Stack Traces), รุ่นอุปกรณ์, เวอร์ชัน Android, เวอร์ชันแอป และสถานะการวินิจฉัยแบบไม่ระบุตัวตน</td>
+              <td>วิเคราะห์และแก้ไขบั๊ก/การแครช (App Stability)</td>
+              <td><strong>ไม่เก็บ</strong> (Zero PII &amp; Zero Invoice Data)</td>
+            </tr>
+            <tr>
+              <td><strong>Firebase Analytics</strong></td>
+              <td>เหตุการณ์การใช้งานฟีเจอร์แบบรวมกลุ่มไม่ระบุตัวตน (เช่น หน้าจอที่เปิดใช้, ประเภทโมดูล/รูปแบบไฟล์ PDF หรือ .docx ที่ส่งออก, ขั้นตอน Onboarding) และ Firebase App Instance ID</td>
+              <td>วัดผลการใช้งานฟีเจอร์เพื่อพัฒนา UX/UI</td>
+              <td><strong>ไม่เก็บ</strong>ชื่อ-สกุล เลขภาษี ยอดเงิน หรือเนื้อหาเอกสาร</td>
+            </tr>
+            <tr>
+              <td><strong>Firebase Remote Config</strong></td>
+              <td>พารามิเตอร์ตั้งค่าแอปแบบไม่ระบุตัวตน (เช่น ตรวจสอบเวอร์ชันขั้นต่ำที่รองรับ และข้อความประกาศในแอป)</td>
+              <td>อัปเดตค่าตั้งค่าระบบและแจ้งเตือนการอัปเดตเวอร์ชัน</td>
+              <td><strong>ไม่เก็บ</strong>ข้อมูลผู้ใช้หรือเนื้อหาเอกสาร</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>4. การสิทธิ์การเข้าถึงอุปกรณ์ (App Permissions) และการชำระเงิน</h3>
+      <ul>
+        <li><strong>รายชื่อผู้ติดต่อ (<code>READ_CONTACTS</code>):</strong> ขอสิทธิ์เฉพาะตอนที่คุณกดปุ่ม “นำเข้าจากรายชื่อ” เท่านั้น ข้อมูลที่เลือกจะถูกคัดลอกเข้าฐานข้อมูลในเครื่องของคุณโดยตรง</li>
+        <li><strong>รูปภาพและสื่อ (Android Photo Picker):</strong> แอปใช้ Android Scoped Photo Picker (<code>ACTION_PICK_IMAGES</code>) สำหรับเลือกโลโก้ ลายเซ็น หรือตราหน่วยงานของคุณเอง โดย<strong>ไม่ขอสิทธิ์อ่านคลังภาพทั้งหมด</strong> (<code>READ_MEDIA_IMAGES</code>)</li>
+        <li><strong>ไบโอเมตริกซ์ (<code>USE_BIOMETRIC</code>):</strong> ใช้สำหรับล็อก/ปลดล็อกแอปผ่านระบบความปลอดภัยของ Android ในเครื่อง ข้อมูลลายนิ้วมือ/ใบหน้าไม่เคยออกจากชิปความปลอดภัยของอุปกรณ์</li>
+        <li><strong>การสมัครสมาชิก Pro (Google Play Billing / RevenueCat):</strong> การซื้อและต่ออายุแพ็กเกจ Pro ดำเนินการผ่านระบบ Google Play Billing โดยใช้รหัสผู้ใช้งานแบบไม่ระบุตัวตน (Anonymous App User ID) และโทเคนใบเสร็จการซื้อจาก Google Play เพื่อตรวจสอบสิทธิ์ Pro เท่านั้น</li>
+      </ul>
+
+      <h3>5. ฐานทางกฎหมายในการประมวลผลข้อมูลตาม PDPA (พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562)</h3>
+      <ul>
+        <li><strong>การปฏิบัติตามสัญญา (Contractual Necessity):</strong> การตรวจสอบสิทธิ์แพ็กเกจ Pro ผ่าน Google Play Billing</li>
+        <li><strong>ประโยชน์โดยชอบด้วยกฎหมาย (Legitimate Interest):</strong> การเก็บ Crash Logs แบบไม่ระบุตัวตนผ่าน Firebase Crashlytics และ Remote Config เพื่อความปลอดภัยและเสถียรภาพของแอป</li>
+        <li><strong>ความยินยอม (Consent):</strong> การเชื่อมต่อ Google Drive Backup, การนำเข้าข้อมูลจากสมุดโทรศัพท์ และการวิเคราะห์การใช้งานแบบไม่ระบุตัวตนผ่าน Firebase Analytics (ผู้ใช้สามารถจัดการหรือเพิกถอนความยินยอมได้ตลอดเวลา)</li>
+      </ul>
+
+      <h3>6. สิทธิของเจ้าของข้อมูลส่วนบุคคล (PDPA Rights)</h3>
+      <p>ภายใต้ PDPA คุณมีสิทธิขอเข้าถึง ขอรับสำเนา ขอแก้ไข ขอให้ลบหรือทำลาย ขอระงับการใช้ คัดค้านการประมวลผล เพิกถอนความยินยอม และร้องเรียนต่อสำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (สคส.) โดยสามารถดำเนินการลบข้อมูลด้วยตนเองได้ทันทีตามขั้นตอนในหัวข้อ <a href="#data-deletion">การลบข้อมูล</a> หรือติดต่อเราผ่านอีเมลด้านล่าง</p>
+
+      <h3>7. ความเป็นส่วนตัวของเด็กและผู้เยาว์</h3>
+      <p>Billoq เป็นแอปพลิเคชันสำหรับการจัดการธุรกิจและเอกสารราชการ ไม่ได้มุ่งเน้นให้บริการแก่เด็กอายุต่ำกว่า 13 ปี (หรือผู้เยาว์ที่ยังไม่มีความสามารถทำนิติกรรมตามกฎหมายโดยปราศจากความยินยอมของผู้ปกครอง) และไม่มีเจตนาเก็บรวบรวมข้อมูลส่วนบุคคลจากเด็กโดยรู้เท่าไม่ถึงการณ์</p>
+
+      <h3>8. การปรับปรุงนโยบาย</h3>
+      <p>เราอาจปรับปรุงนโยบายความเป็นส่วนตัวนี้เป็นครั้งคราวเพื่อให้สอดคล้องกับการเปลี่ยนแปลงของฟีเจอร์หรือกฎหมาย โดยจะแจ้งวันที่แก้ไขล่าสุดไว้ด้านบนของหน้านี้</p>
+    </article>
+
+    <!-- ===================================================================== -->
+    <!-- ENGLISH SECTION                                                       -->
+    <!-- ===================================================================== -->
+    <article id="en" class="policy-section" lang="en">
+      <span class="section-badge">English · Google Play Data Safety &amp; PDPA Aligned</span>
+      <h2>Privacy Policy — Billoq (com.billoq.app)</h2>
+
+      <p>
+        This Privacy Policy explains how <strong>Billoq</strong> (Package ID: <code>com.billoq.app</code>), developed and operated by
+        <span class="placeholder-tag">[YOUR DEVELOPER / COMPANY NAME]</span> (“Developer”, “we”, “us”, or “our”),
+        handles information in compliance with Thailand’s <strong>Personal Data Protection Act B.E. 2562 (PDPA)</strong> and <strong>Google Play User Data &amp; Data Safety policies</strong>.
+      </p>
+
+      <div class="callout disclaimer">
+        <strong>Important Non-Government Disclaimer:</strong>
+        Billoq is an independent, private productivity application and is <strong>NOT affiliated with, endorsed by, authorized by, or an official service of the Royal Thai Government, the Revenue Department, the Comptroller General's Department, the Office of the Prime Minister, or any government agency</strong>. Official document templates and Sarabun layouts are provided strictly as offline formatting tools for user convenience.
+      </div>
+
+      <h3>1. 100% Local On-Device Storage (Offline-First Architecture)</h3>
+      <p>Billoq operates on a strict <strong>Offline-First</strong> architecture. All business profiles, tax identifiers, PromptPay IDs, client/vendor directories, financial line items, and generated documents—including Quotations (QT), Delivery Notes (DO), Invoices (IV), Billing Notes (BN), Tax Invoices/Receipts (TIV/RE), Cash Receipt Vouchers (CRV), Withholding Tax Certificates 50 Tawi (WHT50), Credit/Debit Notes (CN/DN), Purchase Orders (PO), Service Agreements (CON_SVC), OCPB 2568 Lease Agreements (CON_RENT), Rent &amp; Utility Bills (RENT_BILL), 13 Thai Sarabun document types, 4 Procurement Mission Bundles (W727), 48 Official Forms, and exported PDF, Word (<code>.docx</code>), CSV, or XLSX files—are stored <strong>exclusively on your device</strong> inside local SQLite and app-private storage.</p>
+      <div class="callout">
+        <strong>Zero Server Access to Financial Contents:</strong> Billoq servers <strong>NEVER</strong> collect, upload, read, sell, or store the contents of your invoices, tax records, client contacts, financial amounts, or official documents.
+      </div>
+
+      <h3>2. Optional User-Initiated Google Drive Backup</h3>
+      <ul>
+        <li>Cloud backup is strictly <strong>opt-in</strong> and only activates when you manually sign in to Google and initiate a backup.</li>
+        <li>Billoq requests Google Sign-In profile info (name and email address displayed locally in Settings) and the restricted <code>https://www.googleapis.com/auth/drive.file</code> scope.</li>
+        <li>Under <code>drive.file</code>, Billoq can access <strong>only the backup archives it creates</strong> inside your dedicated backup folder in your personal Google Drive. We cannot view, modify, or access any other files in your Drive, and we do not copy backups to developer-owned servers.</li>
+      </ul>
+
+      <h3>3. Firebase Services (Anonymous Crash Diagnostics, Analytics &amp; Config)</h3>
+      <p>To maintain app reliability and deliver safe version updates, Billoq uses the following <strong>Google Firebase</strong> services with <strong>Zero PII and Zero Document Content</strong>:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Data Processed</th>
+              <th>Purpose</th>
+              <th>PII / Invoice Content</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Firebase Crashlytics</strong></td>
+              <td>Anonymous crash stack traces, device model, Android OS version, app version, and non-identifying diagnostic state</td>
+              <td>App stability, crash debugging &amp; bug fixes</td>
+              <td><strong>None</strong> (Zero PII, Zero financial/document data)</td>
+            </tr>
+            <tr>
+              <td><strong>Firebase Analytics</strong></td>
+              <td>Anonymous aggregated feature-usage events (screen views, document module usage, PDF/DOCX export format metrics, onboarding steps) and anonymous App Instance ID</td>
+              <td>Product analytics &amp; UX improvement</td>
+              <td><strong>None</strong> (Zero names, tax IDs, amounts, or text)</td>
+            </tr>
+            <tr>
+              <td><strong>Firebase Remote Config</strong></td>
+              <td>Lightweight app version check &amp; announcement configuration flags</td>
+              <td>App version compatibility &amp; notice flags</td>
+              <td><strong>None</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>4. Device Permissions &amp; Subscriptions</h3>
+      <ul>
+        <li><strong>Contacts (<code>READ_CONTACTS</code>):</strong> Requested strictly on-demand only when you tap “Import from contacts”. Imported records remain strictly inside your local SQLite database.</li>
+        <li><strong>Images / Logos / Emblems (Android Photo Picker):</strong> Uses Android Scoped Photo Picker (<code>ACTION_PICK_IMAGES</code>) for company logos, signatures, and user-uploaded emblems. Broad storage permission (<code>READ_MEDIA_IMAGES</code>) is explicitly excluded.</li>
+        <li><strong>Biometric Lock (<code>USE_BIOMETRIC</code>):</strong> Executed locally via Android BiometricPrompt hardware security; biometric data never leaves your device.</li>
+        <li><strong>Pro Subscriptions (Google Play Billing / RevenueCat):</strong> Processed securely by Google Play Billing. Only anonymous app user identifiers and Google Play purchase tokens are processed to verify active Pro entitlements.</li>
+      </ul>
+
+      <h3>5. Data Retention, Security &amp; Third-Party Processors</h3>
+      <ul>
+        <li>Local database files remain on your device until you delete them or uninstall the app.</li>
+        <li>Google Drive backup archives remain in your personal Google Drive under your sole control.</li>
+        <li>Anonymous Firebase Crashlytics logs and Analytics event aggregates are retained per Google Firebase standard retention schedules (typically 90 days for Crashlytics logs / up to 14 months for Analytics aggregates).</li>
+        <li>Third-party policies: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>, and <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</li>
+        <li>We do <strong>not</strong> sell personal data and we do <strong>not</strong> display third-party advertisements.</li>
+      </ul>
+
+      <h3>6. Children’s Privacy</h3>
+      <p>Billoq is intended for business, freelance, and administrative productivity and is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.</p>
+    </article>
+
+    <!-- ===================================================================== -->
+    <!-- DATA DELETION & CONTACT SECTION                                       -->
+    <!-- ===================================================================== -->
+    <article id="data-deletion" class="policy-section">
+      <span class="section-badge">PDPA &amp; Google Play Data Deletion Guide</span>
+      <h2>ขั้นตอนการลบข้อมูลและการติดต่อผู้พัฒนา / Data Deletion &amp; Contact</h2>
+
+      <div class="callout pdpa">
+        คุณสามารถควบคุมและลบข้อมูลทั้งหมดของคุณได้ด้วยตนเองตลอดเวลา รวมถึงขอลบตัวระบุการวินิจฉัยแบบไม่ระบุตัวตนตามสิทธิ PDPA และนโยบายของ Google Play
+      </div>
+
+      <h3>A. ลบข้อมูลธุรกิจและเอกสารทั้งหมดในเครื่อง (Delete Local On-Device Data)</h3>
+      <ol>
+        <li><strong>ภาษาไทย:</strong> ไปที่ <strong>การตั้งค่าในแอป Billoq</strong> เพื่อลบข้อมูล/รีเซ็ตฐานข้อมูล หรือไปที่ <strong>การตั้งค่า Android &rarr; แอป &rarr; Billoq &rarr; พื้นที่เก็บข้อมูล &rarr; ล้างข้อมูล (Clear Storage)</strong> หรือถอนการติดตั้งแอป ข้อมูล SQLite ทั้งหมดในเครื่องจะถูกลบถาวรทันที</li>
+        <li><strong>English:</strong> Reset data in <strong>Billoq Settings</strong>, or open <strong>Android Settings &rarr; Apps &rarr; Billoq &rarr; Storage &amp; cache &rarr; Clear storage</strong>, or uninstall the app to permanently remove all local SQLite databases and cached exports.</li>
+      </ol>
+
+      <h3>B. ลบไฟล์สำรองบน Google Drive และยกเลิกการเชื่อมต่อ (Delete Cloud Backups &amp; Revoke Access)</h3>
+      <ol>
+        <li>เปิด <strong>Google Drive</strong> ของคุณ แล้วลบโฟลเดอร์ไฟล์สำรองของแอป (เช่น <code>Billoq Backups</code> หรือ <code>ThaiDocHub Backups</code>) และล้างถังขยะใน Google Drive</li>
+        <li>ไปที่ <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account &rarr; Third-party apps &amp; services</a> แล้วกดยกเลิกการเข้าถึงของแอป <strong>Billoq</strong></li>
+      </ol>
+
+      <h3>C. ขอลบตัวระบุการวินิจฉัยหรือประวัติสิทธิ์แบบไม่ระบุตัวตน (Request Deletion of Diagnostic / Billing IDs)</h3>
+      <p>
+        หากคุณต้องการให้ผู้พัฒนาประสานงานลบข้อมูล Crashlytics / Analytics App Instance ID หรือข้อมูลอ้างอิงสิทธิ์การซื้อแบบไม่ระบุตัวตนในระบบ RevenueCat กรุณาส่งอีเมลมาที่ช่องทางติดต่อด้านล่างพร้อมระบุหัวข้อ <strong>“Data Deletion Request — Billoq (com.billoq.app)”</strong> เราจะดำเนินการภายใน <strong>30 วัน</strong> ตามกรอบเวลา PDPA
+      </p>
+
+      <div class="contact-box">
+        <strong>ผู้พัฒนา / ผู้ควบคุมข้อมูลส่วนบุคคล (Developer / Data Controller Contact):</strong><br />
         <ul>
-          <li>Business/workspace details (company name, address, tax ID, branch code, logos, signatures, rubber stamps, and bank/PromptPay payment details).</li>
-          <li>Client directory, product/service catalog, rental units, utility meter logs, and business documents (quotations, invoices, tax invoices, receipts, 50 Tawi certificates, contracts, and rent bills).</li>
-          <li>User-attached receipts, payment slips, or document photos.</li>
+          <li><strong>ผู้พัฒนา / นิติบุคคล (Developer / Entity):</strong> <span class="placeholder-tag">[YOUR DEVELOPER OR COMPANY NAME]</span></li>
+          <li><strong>อีเมลติดต่อ / DPO Contact Email:</strong> <span class="placeholder-tag">[support@billoq.app — REPLACE WITH YOUR REAL EMAIL]</span></li>
+          <li><strong>เว็บไซต์ / URL นโยบายนี้ (Policy URL):</strong> <span class="placeholder-tag">[https://YOUR_USERNAME.github.io/billoq-legal/privacy_policy.html]</span></li>
         </ul>
-        <p>Billoq sets <code>android:allowBackup="false"</code> so sensitive financial databases are never silently copied to unencrypted system backups.</p>
-
-        <h2>2. Device Permissions &amp; Why We Request Them</h2>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Permission / API</th>
-                <th>Purpose &amp; User Control</th>
-                <th>Uploaded to Developer Server?</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><code>READ_CONTACTS</code><br />(Optional, on-demand)</td>
-                <td>Requested strictly when you tap <em>"Import from Contacts"</em> to pre-fill a customer's name, phone number, or email into your local Billoq client list. Never accessed in the background.</td>
-                <td><strong>No</strong> — stored only on your device.</td>
-              </tr>
-              <tr>
-                <td>Android Scoped Photo Picker<br />(<code>ACTION_PICK_IMAGES</code>)</td>
-                <td>Used when you pick a business logo, signature, company stamp, payment slip, or document photo. Billoq does <strong>not</strong> request broad gallery permissions (<code>READ_MEDIA_IMAGES</code> is explicitly removed).</td>
-                <td><strong>No</strong> — copied only into your local app workspace.</td>
-              </tr>
-              <tr>
-                <td><code>USE_BIOMETRIC</code><br />(Optional)</td>
-                <td>Powers the optional Biometric App Lock using Android's system biometric prompt. Billoq never reads, accesses, or stores fingerprint or facial biometric data.</td>
-                <td><strong>No</strong> — handled entirely by Android OS.</td>
-              </tr>
-              <tr>
-                <td><code>INTERNET</code></td>
-                <td>Used only for optional features you initiate: Google Play Billing subscription verification/purchase, Google Play Integrity verification, optional personal Google Drive backup/restore, and opening legal/support links.</td>
-                <td>Only standard Google Play / Google Drive API calls initiated by you.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h2>3. Optional Third-Party Services</h2>
-        <ul>
-          <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> If you subscribe to Billoq Pro, payment processing, billing history, trials, and cancellations are handled directly by Google Play under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>. Billoq does not collect or store credit card or bank payment credentials.</li>
-          <li><strong>Optional Personal Google Drive Backup (<code>drive.file</code> scope):</strong> Pro users may optionally sign in with Google to save or restore AES-256-GCM encrypted backup files (<code>.tdhbackup</code>) in their own personal Google Drive. Billoq uses the restricted <code>drive.file</code> scope, meaning it can only access backup files created by Billoq itself and cannot read or modify any other files in your Drive.</li>
-          <li><strong>Google Play Integrity API:</strong> Used solely to verify genuine app distribution and prevent unauthorized binary tampering.</li>
-          <li><strong>Sharing &amp; Export:</strong> When you tap Share (PDF, PNG, CSV, XLSX, RD Prep TXT, or local backup), Android's share sheet sends the exported file only to the destination app you choose (e.g., LINE, Email, WhatsApp, or local storage).</li>
-        </ul>
-
-        <h2>4. No Advertising, Tracking, or Data Selling</h2>
-        <p>Billoq contains <strong>zero third-party advertising SDKs</strong>, zero behavioral ad tracking, and does not sell, rent, or trade personal or business data to any third party.</p>
-
-        <h2>5. Data Retention &amp; Deletion</h2>
-        <p>Because Billoq does not hold user accounts or remote databases of your documents, you have complete control over your data at all times. You can delete workspace records inside the app (<strong>Account / Business → Settings → Reset Workspace Data</strong>), uninstall the app, or remove backup files from your personal Google Drive. Full step-by-step instructions are available on our <a href="../delete-data/">Data Deletion page</a>.</p>
-
-        <h2>6. Children's Privacy</h2>
-        <p>Billoq is a commercial billing, accounting, and contract management tool designed for adults and business operators (18+). It is not directed to children under the age of 13, and we do not knowingly collect personal information from children.</p>
-
-        <h2>7. Changes &amp; Contact</h2>
-        <p>If we update this Privacy Policy, we will post the revised version on this page with an updated effective date. For privacy questions or PDPA/GDPR inquiries, contact us at <a href="mailto:support@billoq.app">support@billoq.app</a>.</p>
-      </section>
-
-      <hr class="lang-divider" />
-
-      <!-- THAI SECTION (PDPA B.E. 2562) -->
-      <section id="th" lang="th" style="padding:0;">
-        <h1>นโยบายความเป็นส่วนตัว (ภาษาไทย)</h1>
-        <div class="callout">
-          <strong>หลักการทำงานแบบออฟไลน์ 100%:</strong> แอปพลิเคชัน <strong>Billoq</strong> (<code>com.billoq.app</code>) ออกแบบให้ทำงานแบบออฟไลน์บนเครื่องของผู้ใช้เป็นหลัก <strong>ไม่มีการบังคับสมัครสมาชิก และไม่มีเซิร์ฟเวอร์ของผู้พัฒนาที่เก็บ ดู หรือขายข้อมูลยอดขาย เอกสาร ใบกำกับภาษี เลขผู้เสียภาษี หรือรายชื่อลูกค้าของคุณ</strong>
-        </div>
-
-        <h2>1. ข้อมูลที่จัดเก็บภายในเครื่องของคุณ</h2>
-        <p>ข้อมูลกิจการ ชื่อบริษัท เลขประจำตัวผู้เสียภาษี โลโก้ ลายเซ็น ตราประทับ รายชื่อลูกค้า รายการสินค้า ห้องเช่า/มิเตอร์น้ำ-ไฟ และเอกสารทุกประเภท จะถูกจัดเก็บในฐานข้อมูล SQLite ภายในเครื่องของคุณเท่านั้น โดยตั้งค่า <code>android:allowBackup="false"</code> เพื่อป้องกันการสำรองข้อมูลทางการเงินแบบไม่ได้เข้ารหัสโดยอัตโนมัติ</p>
-
-        <h2>2. สิทธิ์การเข้าถึงอุปกรณ์และวัตถุประสงค์การใช้งาน</h2>
-        <ul>
-          <li><strong>รายชื่อผู้ติดต่อ (<code>READ_CONTACTS</code>):</strong> ขอสิทธิ์เฉพาะเมื่อคุณกดปุ่ม <em>"นำเข้าจากรายชื่อโทรศัพท์"</em> เพื่อช่วยกรอกชื่อ เบอร์โทร และอีเมลลูกค้าลงในฐานข้อมูลในเครื่องของคุณ ไม่มีการอ่านรายชื่อเบื้องหลังและไม่ส่งออกไปยังเซิร์ฟเวอร์ภายนอก</li>
-          <li><strong>การเลือกรูปภาพ (Android Scoped Photo Picker):</strong> ใช้เฉพาะรูปที่คุณกดเลือกเพื่อใส่โลโก้ ลายเซ็น ตราประทับ สลิปโอนเงิน หรือภาพแนบเอกสาร แอปไม่ได้ขอสิทธิ์เข้าถึงคลังภาพทั้งหมด (<code>READ_MEDIA_IMAGES</code>)</li>
-          <li><strong>ลายนิ้วมือ / ยืนยันตัวตน (<code>USE_BIOMETRIC</code>):</strong> ใช้สำหรับฟีเจอร์ล็อกแอปผ่านระบบความปลอดภัยของ Android โดยตรง แอปไม่สามารถอ่านหรือเก็บข้อมูลชีวมิติของคุณได้</li>
-          <li><strong>อินเทอร์เน็ต (<code>INTERNET</code>):</strong> ใช้เฉพาะเมื่อคุณทำรายการสมัคร/กู้คืนสมาชิก Billoq Pro ผ่าน Google Play Billing, ตรวจสอบความถูกต้องของแอปผ่าน Google Play Integrity API หรือเลือกสำรอง/กู้คืนไฟล์เข้ารหัสขึ้น Google Drive ส่วนตัวของคุณเอง</li>
-        </ul>
-
-        <h2>3. บริการเสริมจาก Google (เฉพาะเมื่อผู้ใช้เลือกใช้งาน)</h2>
-        <ul>
-          <li><strong>Google Play Billing:</strong> การชำระเงิน การทดลองใช้ และการยกเลิก Billoq Pro ดำเนินการผ่านระบบ Google Play โดยตรง แอปไม่ได้เก็บข้อมูลบัตรเครดิตหรือรหัสธนาคารของคุณ</li>
-          <li><strong>Google Drive ส่วนตัว (<code>drive.file</code>):</strong> ผู้ใช้ Pro สามารถเลือกสำรองไฟล์ <code>.tdhbackup</code> ที่เข้ารหัส AES-256-GCM ไว้บน Google Drive ส่วนตัวของตนเองได้ โดยแอปเข้าถึงได้เฉพาะไฟล์สำรองที่สร้างจาก Billoq เท่านั้น ไม่สามารถอ่านไฟล์อื่นใน Drive ของคุณได้</li>
-        </ul>
-
-        <h2>4. สิทธิ์เจ้าของข้อมูลและการลบข้อมูล (PDPA พ.ศ. 2562)</h2>
-        <p>คุณสามารถส่งออก ล้างข้อมูลกิจการ หรือลบข้อมูลทั้งหมดได้ด้วยตนเองตลอดเวลาผ่านเมนู <strong>ตั้งค่า → ล้างข้อมูลในกิจการ</strong> ถอนการติดตั้งแอป หรือดูรายละเอียดเพิ่มเติมที่หน้า <a href="../delete-data/">ขั้นตอนการลบข้อมูล</a> หากมีข้อสงสัยติดต่อได้ที่ <a href="mailto:support@billoq.app">support@billoq.app</a></p>
-      </section>
+      </div>
     </article>
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <div>© 2026 <strong>Billoq</strong> (<code>com.billoq.app</code>)</div>
-      <div class="footer-links">
-        <a href="../">Home</a>
-        <a href="./">Privacy Policy</a>
-        <a href="../terms/">Terms of Use</a>
-        <a href="../delete-data/">Data Deletion</a>
-      </div>
-    </div>
+    &copy; 2026 Billoq (<code>com.billoq.app</code>). Offline-First Business &amp; Document Suite. All rights reserved.
   </footer>
 </body>
 </html>
