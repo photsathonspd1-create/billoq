@@ -1,101 +1,540 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Use — Billoq (com.billoq.app)</title>
-  <meta name="description" content="Terms of Use and Google Play Subscription Terms for Billoq (com.billoq.app)." />
-  <link rel="icon" type="image/png" href="../assets/billoq-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/style.css" />
+  <title>Terms of Service / ข้อกำหนดการใช้งาน — Billoq (com.billoq.app)</title>
+  <meta name="description" content="Terms of Service for Billoq v1.0.0 (com.billoq.app) — Offline-first data ownership, Free tier &amp; Google Play auto-renewing subscriptions, Non-Government disclaimer, and intellectual property protection." />
+  <style>
+    :root {
+      --primary: #2563EB;
+      --primary-dark: #1D4ED8;
+      --navy: #001C52;
+      --tint: #EFF6FF;
+      --tint-border: #BFDBFE;
+      --mint: #10B981;
+      --mint-bg: #ECFDF5;
+      --amber-bg: #FFFBEB;
+      --amber-border: #FDE68A;
+      --amber-text: #92400E;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #1E293B;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "IBM Plex Sans Thai", "Noto Sans Thai", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #1750C4 55%, var(--primary) 100%);
+      color: #FFFFFF;
+      padding: 40px 20px 36px;
+      border-bottom: 4px solid #38BDF8;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #FFFFFF;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      box-shadow: 0 6px 18px rgba(0, 28, 82, 0.32);
+      border: 2px solid #BFDBFE;
+    }
+
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-pkg {
+      font-size: 12.5px;
+      color: #BFDBFE;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .lang-nav {
+      display: inline-flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-pill {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+
+    .lang-pill:hover,
+    .lang-pill.active {
+      background: #FFFFFF;
+      color: var(--navy);
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 800;
+      line-height: 1.28;
+    }
+
+    .hero-sub {
+      margin: 0;
+      color: #DBEAFE;
+      font-size: 15px;
+      max-width: 740px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .meta-chip {
+      background: rgba(239, 246, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 12.5px;
+      color: #EFF6FF;
+    }
+
+    main {
+      padding: 28px 20px 64px;
+    }
+
+    .policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(22px, 4vw, 36px);
+      margin-bottom: 28px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+
+    .section-badge {
+      display: inline-block;
+      background: var(--tint);
+      color: var(--primary-dark);
+      border: 1px solid var(--tint-border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--navy);
+      font-size: 24px;
+      font-weight: 800;
+      border-bottom: 2px solid var(--tint);
+      padding-bottom: 10px;
+    }
+
+    h3 {
+      margin: 26px 0 10px;
+      color: var(--navy);
+      font-size: 17.5px;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul, ol {
+      margin: 8px 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .callout {
+      background: var(--tint);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14.5px;
+    }
+
+    .callout.disclaimer {
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      border-left: 4px solid #D97706;
+      color: var(--amber-text);
+    }
+
+    .callout.security {
+      background: var(--mint-bg);
+      border-left: 4px solid var(--mint);
+      color: #065F46;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 600px;
+    }
+
+    th {
+      background: var(--tint);
+      color: var(--navy);
+      text-align: left;
+      font-weight: 700;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--tint-border);
+    }
+
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    code {
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .contact-box {
+      background: var(--tint);
+      border: 1px solid var(--tint-border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 16px;
+    }
+
+    a {
+      color: var(--primary-dark);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 12px 20px 36px;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 28px 16px 26px;
+      }
+      main {
+        padding: 20px 14px 48px;
+      }
+      .policy-section {
+        padding: 18px 16px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand-link" href="../">
-        <img src="../assets/billoq-icon.png" alt="Billoq App Icon" />
-        <span>Billoq</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../">หน้าแรก</a>
-        <a href="../privacy/">Privacy Policy</a>
-        <a class="active" href="./">Terms</a>
-        <a href="../delete-data/">Data Deletion</a>
-      </nav>
+  <header class="hero">
+    <div class="container">
+      <div class="brand-row">
+        <a class="brand-badge" href="../">
+          <div class="brand-mark">BILLOQ</div>
+          <div>
+            <div class="brand-title">Billoq — ข้อกำหนดการใช้งาน / Terms of Service</div>
+            <div class="brand-pkg">Android Package ID: com.billoq.app · Version 1.0.0</div>
+          </div>
+        </a>
+        <nav class="lang-nav" aria-label="Navigation">
+          <a class="lang-pill" href="../">หน้าหลัก / Home</a>
+          <a class="lang-pill active" href="#th">ภาษาไทย (TH)</a>
+          <a class="lang-pill" href="#en">English (EN)</a>
+          <a class="lang-pill" href="../privacy/">Privacy Policy</a>
+        </nav>
+      </div>
+      <h1>ข้อกำหนดและเงื่อนไขการใช้งานแอปพลิเคชัน Billoq (Terms of Service)</h1>
+      <p class="hero-sub">
+        ข้อกำหนดนี้ครอบคลุมสิทธิความเป็นเจ้าของข้อมูลแบบ Offline-First เงื่อนไขโควตาฟรีและการสมัครสมาชิก Google Play Subscription ข้อสงวนสิทธิ์ไม่ใช่หน่วยงานราชการ และการคุ้มครองทรัพย์สินทางปัญญาสำหรับ Billoq v1.0.0
+      </p>
+      <div class="meta-strip">
+        <span class="meta-chip">มีผลบังคับใช้ / Effective Date: 2026-12-07</span>
+        <span class="meta-chip">Version: 1.0.0 (com.billoq.app)</span>
+        <span class="meta-chip">Google Play Billing Compliant</span>
+      </div>
     </div>
   </header>
 
-  <main class="container doc-shell">
-    <article class="doc-card">
-      <h1>Terms of Use / ข้อกำหนดการใช้งาน</h1>
-      <div class="doc-meta">
-        <strong>App Name:</strong> Billoq (<code>com.billoq.app</code>) &nbsp;·&nbsp;
-        <strong>Effective Date:</strong> December 7, 2026 &nbsp;·&nbsp;
-        <strong>Support:</strong> <a href="mailto:support@billoq.app">support@billoq.app</a>
+  <main class="container">
+    <!-- ===================================================================== -->
+    <!-- THAI SECTION                                                          -->
+    <!-- ===================================================================== -->
+    <article id="th" class="policy-section" lang="th">
+      <span class="section-badge">ภาษาไทย · ข้อกำหนดการใช้งาน Billoq v1.0.0</span>
+      <h2>ข้อกำหนดและเงื่อนไขการใช้งาน (Terms of Service)</h2>
+
+      <p>
+        การใช้งานแอปพลิเคชัน <strong>Billoq</strong> (รหัสแพ็กเกจ <code>com.billoq.app</code> เวอร์ชัน <code>1.0.0</code>)
+        ถือว่าคุณได้อ่าน เข้าใจ และตกลงผูกพันตามข้อกำหนดการใช้งานฉบับนี้ และ
+        <a href="../privacy/">นโยบายความเป็นส่วนตัว (Privacy Policy)</a> ของเราแล้ว
+        หากคุณไม่เห็นด้วยกับข้อกำหนดใดๆ โปรดหยุดใช้งานและถอนการติดตั้งแอปพลิเคชันออกจากอุปกรณ์ของคุณ
+      </p>
+
+      <div class="callout disclaimer">
+        <strong>1. ข้อสงวนสิทธิ์สำคัญ: ไม่ใช่แอปของหน่วยงานราชการ (Non-Government Disclaimer)</strong><br />
+        Billoq เป็นแอปพลิเคชันเครื่องมือเพิ่มประสิทธิภาพการทำงานส่วนบุคคลและธุรกิจเอกชน
+        <strong>ไม่มีความเกี่ยวข้อง ไม่ได้รับการรับรอง ไม่ได้รับอนุญาต และไม่ใช่บริการอย่างเป็นทางการของรัฐบาลไทย กรมสรรพากร กรมบัญชีกลาง สำนักนายกรัฐมนตรี หรือหน่วยงานราชการใดๆ</strong>
+        แบบฟอร์มหนังสือราชการตามระเบียบงานสารบรรณ 13 ประเภท ชุดจัดซื้อจัดจ้าง และแบบฟอร์มโครงสร้าง 48 แบบฟอร์ม มีไว้เพื่อช่วยจัดรูปแบบเอกสารแบบออฟไลน์เพื่อความสะดวกเท่านั้น
+        ผู้ใช้งานเป็นผู้รับผิดชอบแต่เพียงผู้เดียวในการตรวจสอบความถูกต้องครบถ้วนของข้อความ ข้อกฎหมาย ข้อกำหนดภาษีอากร (เช่น VAT, 50 ทวิ) และความเหมาะสมของเอกสารก่อนนำไปยื่นหรือใช้งานจริง
       </div>
 
-      <section id="en" style="padding:0;">
-        <h2>1. Acceptance of Terms</h2>
-        <p>By downloading or using <strong>Billoq</strong> (<code>com.billoq.app</code>), you agree to these Terms of Use. If you do not agree, please uninstall and discontinue use of the application.</p>
+      <h3>2. กรรมสิทธิ์ข้อมูลแบบ Offline-First และการสำรองข้อมูล (Data Ownership)</h3>
+      <ul>
+        <li><strong>ความเป็นเจ้าของข้อมูล 100%:</strong> ข้อมูลธุรกิจ บิล ใบกำกับภาษี รายชื่อลูกค้า/คู่ค้า ตราหัวกระดาษ โลโก้ ลายเซ็น และไฟล์ส่งออกทั้งหมด (PDF, Word <code>.docx</code>, CSV, XLSX) ที่จัดเก็บในฐานข้อมูล SQLite บนเครื่องของคุณ <strong>เป็นกรรมสิทธิ์และความรับผิดชอบของคุณแต่เพียงผู้เดียว</strong></li>
+        <li><strong>การสำรองข้อมูล Google Drive ส่วนตัว:</strong> หากคุณเลือกเชื่อมต่อบัญชี Google เพื่อสำรองข้อมูล แอปจะเขียนไฟล์สำรองลงในบัญชี Google Drive ส่วนตัวของคุณโดยตรงภายใต้สิทธิ์ <code>https://www.googleapis.com/auth/drive.file</code> เท่านั้น ผู้พัฒนาไม่สามารถเข้าถึง กู้คืน หรือรับผิดชอบต่อการสูญหายของข้อมูลในเครื่องหากผู้ใช้ไม่ได้สำรองข้อมูลไว้ หรือเผลอลบข้อมูล/ล้างเครื่อง</li>
+      </ul>
 
-        <h2>2. Free Plan &amp; Billoq Pro Subscriptions (Google Play)</h2>
+      <h3>3. โควตาใช้งานฟรีและการสมัครสมาชิกแบบต่ออายุอัตโนมัติ (Free Tier &amp; Google Play Subscriptions)</h3>
+      <ul>
+        <li><strong>สิทธิ์ใช้งานฟรี (Primary Track Free Tier):</strong> ผู้ใช้สามารถเลือกสายงานหลักได้ 1 สายงาน (<code>SME</code> หรือ <code>ราชการ &amp; สารบรรณ</code>) และสามารถสร้าง/ส่งออกเอกสารไม่ซ้ำกันได้ฟรี <strong>5 ฉบับต่อเดือนปฏิทิน</strong> ในสายงานหลักที่เลือก (การส่งออกซ้ำในเอกสาร 5 ฉบับเดิมไม่หักโควตาเพิ่ม)</li>
+        <li><strong>การแยกสายงาน (Cross-Track Separation):</strong> สายงาน <code>SME</code> และสายงาน <code>สารบรรณ</code> แยกสิทธิ์การใช้งานอิสระจากกัน การใช้งานเอกสารข้ามสายงานที่ไม่ได้เลือกเป็นสายหลักจะต้องสมัครแพ็กเกจ Pro ที่เกี่ยวข้องหรือแพ็กเกจ All-in-One ตั้งแต่ฉบับที่ 1</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>แพ็กเกจ (Plan)</th>
+              <th>รอบบิล (Billing Cycle)</th>
+              <th>ราคาปกติ (THB)</th>
+              <th>โปรโมชันเดือนแรก (Introductory Offer)</th>
+              <th>สิทธิ์ที่ได้รับ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SME Pack</strong> (<code>billoq_sme_pro</code>)</td>
+              <td>รายสัปดาห์ / รายเดือน</td>
+              <td><code>฿69 / สัปดาห์</code> หรือ <code>฿129 / เดือน</code></td>
+              <td><strong>ลด 30% เดือนแรก</strong> เหลือ <code>฿89</code> (เฉพาะรายเดือน 1 รอบบิลแรก)</td>
+              <td>ปลดล็อก 12 โมดูลธุรกิจ SME &amp; ภาษีไม่จำกัด</td>
+            </tr>
+            <tr>
+              <td><strong>Sarabun Pack</strong> (<code>billoq_sarabun_pro</code>)</td>
+              <td>รายสัปดาห์ / รายเดือน</td>
+              <td><code>฿69 / สัปดาห์</code> หรือ <code>฿129 / เดือน</code></td>
+              <td><strong>ลด 30% เดือนแรก</strong> เหลือ <code>฿89</code> (เฉพาะรายเดือน 1 รอบบิลแรก)</td>
+              <td>ปลดล็อก 13 แบบสารบรรณ + 48 ฟอร์ม + 4 ชุดภารกิจไม่จำกัด</td>
+            </tr>
+            <tr>
+              <td><strong>All-in-One Pack</strong> (<code>billoq_all_pro</code>)</td>
+              <td>รายสัปดาห์ / รายเดือน</td>
+              <td><code>฿99 / สัปดาห์</code> หรือ <code>฿199 / เดือน</code></td>
+              <td><strong>ลด 30% เดือนแรก</strong> เหลือ <code>฿139</code> (เฉพาะรายเดือน 1 รอบบิลแรก)</td>
+              <td>ปลดล็อกครบทั้ง SME และสารบรรณไม่จำกัด</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>การต่ออายุอัตโนมัติและการยกเลิก:</strong> การชำระเงินทั้งหมดดำเนินการผ่านระบบ <strong>Google Play Store</strong> แพ็กเกจแบบสมัครสมาชิกจะต่ออายุอัตโนมัติในราคาปกติเมื่อครบกำหนดรอบบิล เว้นแต่คุณจะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบบิลปัจจุบัน</li>
+        <li><strong>การจัดการสิทธิ์และการขอคืนเงิน:</strong> คุณสามารถจัดการ เปลี่ยนแพ็กเกจ หรือยกเลิกการสมัครสมาชิกได้ตลอดเวลาที่ <strong>Google Play Store &rarr; การชำระเงินและการสมัครใช้บริการ &rarr; การสมัครใช้บริการ</strong> การคืนเงินเป็นไปตามนโยบายของ Google Play</li>
+      </ul>
+
+      <h3>4. ทรัพย์สินทางปัญญาและมาตรการป้องกันการละเมิดสิทธิ์ (Intellectual Property &amp; Anti-Tamper Notice)</h3>
+      <ul>
+        <li>ซอร์สโค้ด โครงสร้างซอฟต์แวร์ การออกแบบ UI/UX เครื่องมือจัดหน้าเอกสาร แม่แบบโครงสร้าง (Templates) เครื่องหมายการค้า และชื่อ <strong>Billoq</strong> เป็นทรัพย์สินทางปัญญาของผู้พัฒนา ห้ามทำซ้ำ ดัดแปลง ถอดรหัส (Reverse Engineer / Decompile) แก้ไขไฟล์ APK หรือส่งต่อซอฟต์แวร์/ชุดเทมเพลตเพื่อการค้าหรือแข่งขันโดยไม่ได้รับอนุญาต</li>
+        <li>ห้ามกระทำการใดๆ เพื่อแทรกแซง ดัดแปลง ปิดกั้น หรือหลีกเลี่ยงระบบนับโควตา ลายน้ำ หรือระบบตรวจสอบสิทธิ์การชำระเงินของ Google Play</li>
+      </ul>
+      <div class="callout security">
+        <strong>แจ้งเตือนมาตรการป้องกันการบันทึกหน้าจอ (Screenshot &amp; Anti-Bypass Protection):</strong>
+        เพื่อคุ้มครองข้อมูลการเงินส่วนบุคคลของลูกค้าและป้องกันการละเมิดสิทธิ์การใช้งาน แอป Billoq เปิดใช้งานกลไกความปลอดภัยระดับระบบ <code>FLAG_SECURE</code> เพื่อป้องกันการแคปหน้าจอ การอัดวิดีโอหน้าจอ และภาพตัวอย่างบนหน้าสลับแอป รวมถึงแสดงลายน้ำคาดทแยง (<code>ตัวอย่าง • BILLOQ PRO</code>) บนเอกสารตัวอย่างที่เกินโควตาฟรีหรือยังไม่ได้ปลดล็อกแพ็กเกจ
+      </div>
+
+      <h3>5. การจำกัดความรับผิด การเปลี่ยนแปลงข้อกำหนด และกฎหมายที่ใช้บังคับ</h3>
+      <p>
+        แอปพลิเคชันให้บริการตามสภาพที่เป็นอยู่ (<em>“As Is”</em>) ผู้พัฒนาไม่รับผิดชอบต่อความเสียหายทางอ้อม ความสูญเสียทางธุรกิจ ค่าปรับทางภาษี หรือข้อผิดพลาดจากการกรอกข้อมูลและการตีความเอกสารของผู้ใช้งาน ข้อกำหนดนี้อยู่ภายใต้กฎหมายแห่งราชอาณาจักรไทย และอาจได้รับการปรับปรุงตามความเหมาะสมโดยแสดงวันที่มีผลบังคับใช้ล่าสุดไว้ด้านบน
+      </p>
+    </article>
+
+    <!-- ===================================================================== -->
+    <!-- ENGLISH SECTION                                                       -->
+    <!-- ===================================================================== -->
+    <article id="en" class="policy-section" lang="en">
+      <span class="section-badge">English · Billoq v1.0.0 Terms of Service</span>
+      <h2>Terms of Service — Billoq (com.billoq.app)</h2>
+
+      <p>
+        By downloading, installing, or using <strong>Billoq</strong> (Android Package ID: <code>com.billoq.app</code>, Version <code>1.0.0</code>),
+        you agree to be bound by these Terms of Service and our <a href="../privacy/">Privacy Policy</a>.
+        If you do not agree to these terms, please discontinue use and uninstall the application from your device.
+      </p>
+
+      <div class="callout disclaimer">
+        <strong>1. Non-Government Affiliation Disclaimer (Thai Sarabun &amp; Official Forms)</strong><br />
+        Billoq is an independent, private productivity application and is <strong>NOT affiliated with, endorsed by, authorized by, or an official service of the Royal Thai Government, the Revenue Department, the Comptroller General's Department, the Office of the Prime Minister, or any government agency</strong>.
+        The 13 Sarabun letter layouts, procurement bundles, and 48 structured official form templates are provided strictly as offline formatting utilities. Users bear sole responsibility for reviewing legal, tax, accounting, and regulatory accuracy before submitting or relying upon any generated document.
+      </div>
+
+      <h3>2. Offline-First Data Ownership &amp; User Control</h3>
+      <ul>
+        <li><strong>Full User Ownership:</strong> All business profiles, tax IDs, PromptPay IDs, client directories, invoices, contracts, Sarabun documents, and exported files (PDF, Word <code>.docx</code>, CSV, XLSX) stored inside your local SQLite database belong exclusively to you.</li>
+        <li><strong>Optional Google Drive Backups:</strong> When you manually connect your Google account, backups are written directly to your personal Google Drive under the restricted <code>https://www.googleapis.com/auth/drive.file</code> scope. The developer never accesses your document contents and cannot recover local device data that has been deleted or lost without a user-maintained backup.</li>
+      </ul>
+
+      <h3>3. Free Tier &amp; Auto-Renewing Google Play Subscriptions</h3>
+      <ul>
+        <li><strong>Free Tier Quota:</strong> New users choose one primary track (<code>SME</code> or <code>Sarabun</code>) and receive <strong>5 unique document exports per calendar month</strong> free of charge on that primary track (re-exporting any of those same 5 documents does not consume extra quota).</li>
+        <li><strong>Cross-Track Separation:</strong> The <code>SME</code> and <code>Sarabun</code> tracks have separate entitlements. Using the secondary track requires the corresponding Pro pack or the All-in-One pack starting from document #1.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Subscription Pack</th>
+              <th>Billing Cycles</th>
+              <th>Standard Price (THB)</th>
+              <th>Introductory Offer (Monthly Plan)</th>
+              <th>Included Entitlements</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SME Pack</strong> (<code>billoq_sme_pro</code>)</td>
+              <td>Weekly / Monthly</td>
+              <td><code>฿69/wk</code> or <code>฿129/mo</code></td>
+              <td><strong>30% off first month</strong> (<code>฿89</code> for 1 billing period)</td>
+              <td>Unlimited access to all 12 SME billing, tax &amp; contract modules</td>
+            </tr>
+            <tr>
+              <td><strong>Sarabun Pack</strong> (<code>billoq_sarabun_pro</code>)</td>
+              <td>Weekly / Monthly</td>
+              <td><code>฿69/wk</code> or <code>฿129/mo</code></td>
+              <td><strong>30% off first month</strong> (<code>฿89</code> for 1 billing period)</td>
+              <td>Unlimited access to 13 Sarabun formats, 48 forms &amp; 4 mission bundles</td>
+            </tr>
+            <tr>
+              <td><strong>All-in-One Pack</strong> (<code>billoq_all_pro</code>)</td>
+              <td>Weekly / Monthly</td>
+              <td><code>฿99/wk</code> or <code>฿199/mo</code></td>
+              <td><strong>30% off first month</strong> (<code>฿139</code> for 1 billing period)</td>
+              <td>Complete unlimited access across both SME &amp; Sarabun tracks</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>Auto-Renewal &amp; Cancellation:</strong> All subscriptions are processed via <strong>Google Play Billing</strong> and automatically renew at the standard rate unless cancelled at least 24 hours prior to the end of the current billing period.</li>
+        <li><strong>Manage Anytime:</strong> Manage, switch, or cancel subscriptions anytime in <strong>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>. Refunds are handled in accordance with Google Play's refund policies.</li>
+      </ul>
+
+      <h3>4. Intellectual Property, Anti-Tamper &amp; Screenshot Protection</h3>
+      <ul>
+        <li>All application source code, layout engines, structured form schemas, visual assets, and Billoq branding are the intellectual property of the developer. You receive a limited, non-exclusive, non-transferable license for personal or internal business document creation.</li>
+        <li>You may not reverse-engineer, decompile, modify, redistribute, resell, or tamper with Billoq binaries, entitlement checks, quota enforcement, or Google Play Billing verification.</li>
+      </ul>
+      <div class="callout security">
+        <strong>Anti-Tamper &amp; Screenshot Protection Notice:</strong>
+        To safeguard sensitive financial data and enforce licensing integrity, Billoq enables Android native <code>FLAG_SECURE</code> screen-capture/recording protection across the application and applies diagonal watermarks (<code>ตัวอย่าง • BILLOQ PRO</code>) to locked or unsubscribed document previews.
+      </div>
+
+      <h3>5. Disclaimer of Warranties, Governing Law &amp; Support Contact</h3>
+      <p>
+        Billoq is provided on an <em>“AS IS”</em> and <em>“AS AVAILABLE”</em> basis without warranties of uninterrupted operation or legal/tax sufficiency for specific regulatory filings. These Terms are governed by the laws of the Kingdom of Thailand.
+      </p>
+
+      <div class="contact-box">
+        <strong>ติดต่อฝ่ายสนับสนุนและกฎหมาย / Legal &amp; Support Contact:</strong>
         <ul>
-          <li><strong>Free Tier:</strong> Includes core document creation (up to 5 unique exported documents per calendar month, 1 workspace, up to 5 rental units, and unlimited local encrypted backups).</li>
-          <li><strong>Billoq Pro:</strong> Unlocks unlimited exports across all 12 document modules, unlimited workspaces and rental units, accountant tax export packs (PP30 &amp; RD Prep), CSV bulk import, custom branding, and personal Google Drive cloud backup.</li>
-          <li><strong>Billing &amp; Auto-Renewal:</strong> All purchases are processed securely through <strong>Google Play Billing</strong>. Subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period or free trial. Manage or cancel anytime at <em>Google Play → Payments &amp; subscriptions → Subscriptions</em>.</li>
-          <li><strong>Non-Destructive Downgrade Policy:</strong> If your Pro subscription expires or is canceled, you permanently retain the right to view, record payments on, void, and re-export copies of all documents you previously issued.</li>
+          <li><strong>Support Email 1:</strong> <a href="mailto:photsathon.spd@gmail.com">photsathon.spd@gmail.com</a></li>
+          <li><strong>Support Email 2:</strong> <a href="mailto:photsathon.spd1@gmail.com">photsathon.spd1@gmail.com</a></li>
+          <li><strong>Related Pages:</strong> <a href="../">Billoq Home</a> · <a href="../privacy/">Privacy Policy</a> · <a href="../privacy/#data-deletion">Data Deletion Guide</a></li>
         </ul>
-
-        <h2>3. Accounting, Tax &amp; Legal Disclaimer</h2>
-        <p>Billoq is a business productivity and document preparation tool. While Billoq provides helpers for Thai VAT (7%), withholding tax (50 Tawi), Thai Revenue Department report formats (PP30 / RD Prep), and residential lease checklists (OCPB 2568), it does <strong>not</strong> constitute formal accounting, tax, or legal advice. You remain solely responsible for verifying document accuracy and statutory compliance with your accountant or relevant tax authorities.</p>
-
-        <h2>4. Local Data Responsibility &amp; Backups</h2>
-        <p>Because Billoq stores data locally on your device for maximum privacy, you are responsible for keeping regular backups (using Billoq's free local AES-256 encrypted backup or optional Google Drive backup) to prevent data loss from device damage, loss, or factory reset.</p>
-
-        <h2>5. Intellectual Property &amp; Acceptable Use</h2>
-        <p>All software code, layout designs, and trademarks of Billoq belong to its developer. You retain 100% ownership of all business data, logos, and PDF documents you create with the app. You agree not to reverse engineer, redistribute modified binaries, or use the app for fraudulent billing.</p>
-
-        <h2>6. Contact</h2>
-        <p>Questions regarding billing, refunds, or these terms can be sent to <a href="mailto:support@billoq.app">support@billoq.app</a>.</p>
-      </section>
-
-      <hr class="lang-divider" />
-
-      <section id="th" lang="th" style="padding:0;">
-        <h1>ข้อกำหนดการใช้งาน (ภาษาไทย)</h1>
-
-        <h2>1. แพ็กเกจฟรีและการสมัครสมาชิก Billoq Pro ผ่าน Google Play</h2>
-        <ul>
-          <li><strong>แพ็กเกจฟรี:</strong> ใช้งานได้ฟรี (ออกเอกสารได้ 5 ใบต่อเดือน, 1 กิจการ, ห้องเช่า 5 ห้อง และสำรองไฟล์เข้ารหัสในเครื่องได้ไม่จำกัด)</li>
-          <li><strong>แพ็กเกจ Billoq Pro:</strong> ปลดล็อกการออกเอกสารไม่จำกัดครบทั้ง 12 โมดูล, ไม่จำกัดกิจการและห้องเช่า, ชุดส่งออกนักบัญชี ภ.พ.30 / RD Prep, นำเข้า CSV และสำรองข้อมูลขึ้น Google Drive ส่วนตัว</li>
-          <li><strong>การต่ออายุและยกเลิก:</strong> การชำระเงินดำเนินการผ่าน <strong>Google Play</strong> โดยอัตโนมัติและจะต่ออายุรอบบิลถัดไปเว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนครบรอบบิล (หรือก่อนสิ้นสุดช่วงทดลองฟรี) สามารถจัดการหรือยกเลิกได้ตลอดเวลาที่ <em>Google Play → การชำระเงินและการสมัครใช้บริการ → การสมัครใช้บริการ</em></li>
-          <li><strong>นโยบายไม่ล็อกเอกสารเดิมหลังหมดอายุ Pro:</strong> แม้ไม่ได้ต่ออายุ Pro คุณยังคงเปิดดู บันทึกการรับเงิน ยกเลิกเอกสาร และส่งออกสำเนาเอกสารที่เคยออกไว้แล้วได้ตลอดไป</li>
-        </ul>
-
-        <h2>2. ข้อสงวนสิทธิ์ด้านภาษีและกฎหมาย</h2>
-        <p>Billoq เป็นเครื่องมือช่วยจัดทำเอกสารธุรกิจและการคำนวณเบื้องต้น ไม่ใช่บริการให้คำปรึกษาทางบัญชีหรือกฎหมายอย่างเป็นทางการ ผู้ใช้งานมีหน้าที่ตรวจสอบความถูกต้องของตัวเลข ภาษี และเงื่อนไขสัญญาก่อนนำไปยื่นต่อกรมสรรพากรหรือใช้งานทางกฎหมาย</p>
-
-        <h2>3. การสำรองข้อมูลในเครื่อง</h2>
-        <p>เนื่องจากข้อมูลทั้งหมดจัดเก็บไว้ในเครื่องของคุณเพื่อความเป็นส่วนตัวสูงสุด กรุณาสำรองไฟล์เข้ารหัส (ในเครื่องฟรี หรือ Google Drive ส่วนตัว) อย่างสม่ำเสมอเพื่อป้องกันข้อมูลสูญหายกรณีเครื่องเสียหรือสูญหาย</p>
-
-        <h2>4. การติดต่อ</h2>
-        <p>หากมีข้อสงสัยเรื่องการใช้งานหรือคำสั่งซื้อ สามารถติดต่อได้ที่ <a href="mailto:support@billoq.app">support@billoq.app</a></p>
-      </section>
+      </div>
     </article>
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <div>© 2026 <strong>Billoq</strong> (<code>com.billoq.app</code>)</div>
-      <div class="footer-links">
-        <a href="../">Home</a>
-        <a href="../privacy/">Privacy Policy</a>
-        <a href="./">Terms of Use</a>
-        <a href="../delete-data/">Data Deletion</a>
-      </div>
-    </div>
+    &copy; 2026 Billoq (<code>com.billoq.app</code>). Offline-First Business &amp; Document Suite. ·
+    <a href="../">Home</a> ·
+    <a href="../privacy/">Privacy Policy</a> ·
+    <a href="../privacy/#data-deletion">Data Deletion</a>
   </footer>
 </body>
 </html>
