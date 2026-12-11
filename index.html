@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Billoq — ออกบิล SME &amp; สารบรรณไทย (Offline-First) | com.billoq.app</title>
-  <meta name="description" content="Billoq (com.billoq.app) — Offline-first Thai SME invoicing, tax billing (12 modules), and Thai Sarabun official document suite (13 letter formats + 48 forms). Local SQLite storage &amp; optional Google Drive backup." />
+  <meta name="description" content="Billoq (com.billoq.app) — Offline-first Thai SME invoicing, tax billing (12 modules), and Thai Sarabun document formatting suite (13 letter formats + 48 forms). Local SQLite storage &amp; optional Google Drive backup." />
   <style>
     :root {
       --navy: #001C52;
@@ -359,6 +359,37 @@
       color: var(--muted);
     }
 
+    .sources-panel {
+      border-top: 4px solid var(--navy);
+    }
+
+    .sources-note {
+      background: var(--tint);
+      border: 1px solid var(--tint-border);
+      border-left: 4px solid var(--navy);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin: 12px 0 16px;
+      font-size: 14px;
+      color: var(--navy);
+    }
+
+    .sources-list {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 14.5px;
+    }
+
+    .sources-list li {
+      margin-bottom: 8px;
+    }
+
+    .sources-list a {
+      color: var(--primary-dark);
+      font-weight: 600;
+      word-break: break-all;
+    }
+
     .support-box {
       background: var(--navy);
       color: #FFFFFF;
@@ -493,6 +524,39 @@
       <div class="disclaimer-en">
         <strong>English Notice:</strong> Billoq is an independent private productivity application and is <strong>NOT affiliated with, endorsed by, or an official service of the Royal Thai Government, the Revenue Department, the Comptroller General's Department, the Office of the Prime Minister, or any government agency</strong>.
       </div>
+    </section>
+
+    <section id="official-sources" class="panel sources-panel" aria-label="Official Government Reference Sources">
+      <h2 class="section-title">แหล่งข้อมูลอ้างอิงอย่างเป็นทางการ / Official Government Reference Sources</h2>
+      <p class="section-sub">
+        แหล่งข้อมูลสาธารณะที่ใช้อ้างอิงรูปแบบเอกสารใน Billoq (เพื่อความโปร่งใส ผู้ใช้ควรตรวจสอบกฎระเบียบล่าสุดจากเว็บไซต์ราชการโดยตรงก่อนใช้งานจริง)<br />
+        Publicly available official Thai government sources referenced for document layouts, tax rules, and Thai Sarabun document formatting guidelines.
+      </p>
+      <div class="sources-note">
+        <strong>หมายเหตุ (Non-Government Notice):</strong> Billoq เป็นเครื่องมือจัดทำและจัดรูปแบบเอกสารของเอกชน <strong>ไม่ใช่แอปของหน่วยงานราชการ</strong> ไม่รับยื่นเอกสาร และไม่เชื่อมโยงระบบฐานข้อมูลของรัฐ / Billoq is an independent private utility, not a government app, and does not submit filings or connect to government portals.
+      </div>
+      <ul class="sources-list">
+        <li>
+          <strong>กรมสรรพากร (Revenue Department — VAT 7%, Tax Invoice, 50 Tawi, PP.30):</strong>
+          <a href="https://www.rd.go.th" target="_blank" rel="noopener noreferrer">https://www.rd.go.th</a>
+        </li>
+        <li>
+          <strong>ระบบจัดซื้อจัดจ้างภาครัฐ กรมบัญชีกลาง (Comptroller General's Department e-GP — ว 727, ข้อ 213, 214–218, 182):</strong>
+          <a href="https://www.gprocurement.go.th" target="_blank" rel="noopener noreferrer">https://www.gprocurement.go.th</a>
+        </li>
+        <li>
+          <strong>กระทรวงการคลัง (Ministry of Finance — Public Procurement &amp; Finance Regulations):</strong>
+          <a href="https://www.mof.go.th" target="_blank" rel="noopener noreferrer">https://www.mof.go.th</a>
+        </li>
+        <li>
+          <strong>สำนักงานคณะกรรมการคุ้มครองผู้บริโภค สคบ. (OCPB — Residential Lease Standard 2568):</strong>
+          <a href="https://www.ocpb.go.th" target="_blank" rel="noopener noreferrer">https://www.ocpb.go.th</a>
+        </li>
+        <li>
+          <strong>รัฐบาลไทย / สำนักนายกรัฐมนตรี (Royal Thai Government — Official Administrative/Sarabun Standards):</strong>
+          <a href="https://www.thaigov.go.th" target="_blank" rel="noopener noreferrer">https://www.thaigov.go.th</a>
+        </li>
+      </ul>
     </section>
 
     <h2 class="section-title">ความสามารถหลักของ Billoq / Core Capabilities</h2>
